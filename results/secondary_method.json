@@ -1,0 +1,5 @@
+{
+  "ace": "15 quantile bins; move boundaries right to the end of ties; merge duplicates",
+  "logistic": "mean log loss; analytic derivatives; gradient and Newton-step checks",
+  "version": "tie-preserving-ace-stable-logistic-v2"
+}

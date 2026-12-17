@@ -1,0 +1,13 @@
+{
+  "files": {
+    "funsd.parquet": "2853278be1cf0991b53f233a6206a6b022f14419664330639a23e806fbd1ec49",
+    "sroie.parquet": "88eaf89d130453453bd9806eeb98148807d502a27683d7e2c840439de809a695"
+  },
+  "geometry": "corrected",
+  "scope": "primary_matched_rows",
+  "status": "complete",
+  "thresholds": [
+    0.3,
+    0.7
+  ]
+}

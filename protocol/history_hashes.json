@@ -1,0 +1,6 @@
+{
+  "description": "Hashes of the original protocol and scientific amendments; see revision_methods.md for their methods.",
+  "original_generation_protocol_sha256": "88326bac1bea26429906410712f282c48c68a780ef932b19018f06375474d15d",
+  "post_review_analysis_specification_sha256": "60a131ad7343540e82782abf3aacd0ff8af1f9d3f781914d8c3544ac7996b1e3",
+  "post_review_generation_amendment_sha256": "6033d2b228ded4996a3056143c7e2347735976e0547db9247ab22a4d31064073"
+}

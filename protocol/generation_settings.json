@@ -1,0 +1,208 @@
+{
+  "base_crops_accounting": {
+    "actual_feedback_bits": 0,
+    "empty_ack_allowance_bits": 72,
+    "feedback_reserve_bits": 1024,
+    "retransmission_rounds": 0
+  },
+  "burst_profile_parameters": {
+    "medium_burst": {
+      "p_bg": 0.2,
+      "p_gb": 0.01,
+      "p_loss_bad": 0.7,
+      "p_loss_good": 0.005
+    },
+    "severe_burst": {
+      "p_bg": 0.1,
+      "p_gb": 0.005,
+      "p_loss_bad": 0.9,
+      "p_loss_good": 0.01
+    },
+    "short_burst": {
+      "p_bg": 0.5,
+      "p_gb": 0.02,
+      "p_loss_bad": 0.5,
+      "p_loss_good": 0.005
+    }
+  },
+  "channel_seeds": [
+    20260101,
+    20260108,
+    20260115,
+    20260122,
+    20260129
+  ],
+  "confidence_interface": "paddle_recognition_score",
+  "experiment_arms": [
+    {
+      "budgets": [
+        40960,
+        81920,
+        163840,
+        327680
+      ],
+      "burst_profiles": [],
+      "channel_model": "bernoulli_packet_loss",
+      "codecs": [
+        "webp"
+      ],
+      "loss_rates": [
+        0.0,
+        0.05,
+        0.1,
+        0.2
+      ],
+      "modes": [
+        "clean",
+        "full_page",
+        "tiled",
+        "base_crops"
+      ],
+      "name": "primary"
+    },
+    {
+      "budgets": [
+        81920,
+        163840
+      ],
+      "burst_profiles": [],
+      "channel_model": "bernoulli_packet_loss",
+      "codecs": [
+        "jpeg",
+        "jp2"
+      ],
+      "loss_rates": [
+        0.0,
+        0.1
+      ],
+      "modes": [
+        "full_page",
+        "tiled"
+      ],
+      "name": "codec_holdout"
+    },
+    {
+      "budgets": [
+        81920,
+        163840
+      ],
+      "burst_profiles": [
+        "short_burst",
+        "medium_burst",
+        "severe_burst"
+      ],
+      "channel_model": "gilbert_elliott",
+      "codecs": [
+        "webp"
+      ],
+      "loss_rates": [],
+      "modes": [
+        "full_page",
+        "tiled"
+      ],
+      "name": "burst_holdout"
+    }
+  ],
+  "git_sha": "334ce37b22598772f518149c253ef51bc6fe03f8",
+  "label_rule": "NFKC+casefold+whitespace; NED<=0.10; one-to-one IoU>=0.50",
+  "model_revision": "paddle-det:a01756b83b91517afe808dc9e461376b7c4aa63f3f7923a11e08a1fd4c2de964;paddle-rec:7f4edff9bdc694fbf70b37c2233f178382bd9537e2d749f1eb11267145959146",
+  "oracle_interfaces": {
+    "paddle": {
+      "budgets": [
+        81920,
+        163840
+      ],
+      "channel_seeds": [
+        20260101,
+        20260108,
+        20260115,
+        20260122,
+        20260129
+      ],
+      "confidence_interface": "paddle_text_recognition_rec_score",
+      "gpu_lock_sha256": "41a5971f07d135dacb511de423585c35309e17768ecd852aed12dcbaf41dca8b",
+      "loss_rates": [
+        0.0,
+        0.1
+      ],
+      "model_revision": "paddle-rec:7f4edff9bdc694fbf70b37c2233f178382bd9537e2d749f1eb11267145959146",
+      "output_sha256": "b7c93d14a618de49eac53db39910a616c5a3182b9ab842e69a15ca1ac4fc750f",
+      "reconstruction_modes": [
+        "clean",
+        "full_page",
+        "tiled"
+      ]
+    },
+    "trocr": {
+      "budgets": [
+        81920,
+        163840
+      ],
+      "channel_seeds": [
+        20260101,
+        20260108,
+        20260115,
+        20260122,
+        20260129
+      ],
+      "confidence_interface": "trocr_geometric_mean_generated_token_probability",
+      "gpu_lock_sha256": "371ad9c750f117f966151906a88aa3519321674a0565379b2434ed1b65934d88",
+      "loss_rates": [
+        0.0,
+        0.1
+      ],
+      "model_revision": "hf:microsoft/trocr-base-printed@93450be3f1ed40a930690d951ef3932687cc1892",
+      "output_sha256": "883a99d931fc6237b986ad594966f902a2bf1dc26e6f1526d3d2610b57617d58",
+      "reconstruction_modes": [
+        "clean",
+        "full_page",
+        "tiled"
+      ]
+    }
+  },
+  "protocol_version": "v2.3-2026-07-16",
+  "roi_config": {
+    "base_codec": "webp",
+    "base_fraction": 0.45,
+    "base_long_side": 512,
+    "base_quality_index": 20,
+    "base_quality_ladder": [
+      20,
+      15,
+      10,
+      5
+    ],
+    "base_resolution_ladder": [
+      1.0,
+      0.75,
+      0.5,
+      0.35,
+      0.25,
+      0.18,
+      0.12,
+      0.08,
+      0.05,
+      0.03
+    ],
+    "criticality_aware": true,
+    "crop_padding_px": 8,
+    "decode_time_ms": 0.0,
+    "encode_time_ms": 0.0,
+    "fec_rate": 0.6667,
+    "feedback_reserve_bits": 1024,
+    "min_criticality": 0.1,
+    "packet_payload_bytes": 1024,
+    "region_codec": "webp",
+    "region_quality_index": 70,
+    "region_quality_ladder": [
+      70,
+      50,
+      30,
+      20,
+      10
+    ],
+    "task_inference_time_ms": 0.0,
+    "transmission_long_side": 1024
+  },
+  "source_manifest_sha256": "a4a3d55bf72981a1ccda51d6b68a8f787b669649593175f74624b2323c76ec8e"
+}

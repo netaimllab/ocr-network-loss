@@ -1,0 +1,50 @@
+{
+  "paddle": {
+    "cuda_package_index": "https://www.paddlepaddle.org.cn/packages/stable/cu126/",
+    "machine": "x86_64",
+    "packages": {
+      "Pillow": "12.2.0",
+      "numpy": "2.3.5",
+      "paddleocr": "3.7.0",
+      "paddlepaddle": null,
+      "paddlepaddle-gpu": "3.3.1",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.17.1",
+      "torch": null,
+      "torchvision": null,
+      "transformers": "5.12.1"
+    },
+    "pillow_codec_features": {
+      "jpg": true,
+      "jpg_2000": true,
+      "webp": true
+    },
+    "platform": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:16:10) [GCC 11.2.0]",
+    "source_environment_sha256": "73909ec29ff7b1cbfc4f5f9b986aec860795900f4425ceb4304871cf542fd85f"
+  },
+  "trocr": {
+    "cuda_package_index": "https://download.pytorch.org/whl/cu126",
+    "machine": "x86_64",
+    "packages": {
+      "Pillow": "12.2.0",
+      "numpy": "2.3.5",
+      "paddleocr": null,
+      "paddlepaddle": null,
+      "paddlepaddle-gpu": null,
+      "scikit-learn": "1.8.0",
+      "scipy": "1.17.1",
+      "torch": "2.6.0+cu126",
+      "torchvision": "0.21.0+cu126",
+      "transformers": "5.12.1"
+    },
+    "pillow_codec_features": {
+      "jpg": true,
+      "jpg_2000": true,
+      "webp": true
+    },
+    "platform": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:16:10) [GCC 11.2.0]",
+    "source_environment_sha256": "c38ca4e12158c6f3aa8f70b34adcc0e5cdddf48e3b403045ad2181aa136a7b67"
+  }
+}

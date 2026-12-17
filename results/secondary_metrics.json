@@ -1,0 +1,4077 @@
+{
+  "funsd/base_crops": {
+    "scores": {
+      "isotonic": {
+        "ace": 0.020374564289934633,
+        "aurc": 0.3141104702202911,
+        "calibration_fit_reason": null,
+        "calibration_fit_status": "complete",
+        "calibration_intercept_slope": {
+          "intercept": -0.059334256446959,
+          "slope": 0.9784871266897028
+        },
+        "coverage_at_target_risk": [
+          {
+            "coverage": 0.0,
+            "n_accepted": 0,
+            "risk": null,
+            "target_risk": 0.05
+          },
+          {
+            "coverage": 0.00501432664756447,
+            "n_accepted": 147,
+            "risk": 0.07482993197278909,
+            "target_risk": 0.1
+          },
+          {
+            "coverage": 0.13102060308364033,
+            "n_accepted": 3841,
+            "risk": 0.15074199427232493,
+            "target_risk": 0.2
+          }
+        ],
+        "ece_bin_sensitivity": {
+          "10": 0.019538193760424104,
+          "15": 0.022271216340413715,
+          "20": 0.022237105274783994,
+          "30": 0.02247207511317091
+        },
+        "mce": 0.6362380625229315,
+        "mce_bin_support": [
+          {
+            "bin": 0,
+            "count": 7491,
+            "gap": 0.008821324305289232
+          },
+          {
+            "bin": 1,
+            "count": 2941,
+            "gap": 0.024143254246677084
+          },
+          {
+            "bin": 2,
+            "count": 438,
+            "gap": 0.12054410805418056
+          },
+          {
+            "bin": 3,
+            "count": 53,
+            "gap": 0.12797948665663741
+          },
+          {
+            "bin": 4,
+            "count": 1989,
+            "gap": 0.051070835732578646
+          },
+          {
+            "bin": 5,
+            "count": 2518,
+            "gap": 0.012065049525641192
+          },
+          {
+            "bin": 6,
+            "count": 12,
+            "gap": 0.4357751739221507
+          },
+          {
+            "bin": 7,
+            "count": 3,
+            "gap": 0.16666666666666663
+          },
+          {
+            "bin": 8,
+            "count": 1474,
+            "gap": 0.04622910834086169
+          },
+          {
+            "bin": 9,
+            "count": 1,
+            "gap": 0.6362380625229315
+          },
+          {
+            "bin": 10,
+            "count": 2904,
+            "gap": 0.016504619726742886
+          },
+          {
+            "bin": 11,
+            "count": 5789,
+            "gap": 0.014802539356431388
+          },
+          {
+            "bin": 12,
+            "count": 1170,
+            "gap": 0.03613835317895142
+          },
+          {
+            "bin": 13,
+            "count": 2402,
+            "gap": 0.0261837847047669
+          },
+          {
+            "bin": 14,
+            "count": 131,
+            "gap": 0.08375818383120981
+          }
+        ],
+        "risk_at_matched_coverage": [
+          {
+            "accepted_accuracy": 0.8062092352845974,
+            "accepted_risk": 0.19379076471540257,
+            "coverage": 0.25,
+            "n_accepted": 7329
+          },
+          {
+            "accepted_accuracy": 0.7260872898614746,
+            "accepted_risk": 0.27391271013852536,
+            "coverage": 0.5,
+            "n_accepted": 14658
+          },
+          {
+            "accepted_accuracy": 0.5455225340703588,
+            "accepted_risk": 0.4544774659296412,
+            "coverage": 0.75,
+            "n_accepted": 21987
+          },
+          {
+            "accepted_accuracy": 0.41356255969436484,
+            "accepted_risk": 0.5864374403056352,
+            "coverage": 1.0,
+            "n_accepted": 29316
+          }
+        ],
+        "status": "complete"
+      },
+      "platt": {
+        "ace": 0.033102019699753106,
+        "aurc": 0.31364676320501433,
+        "calibration_fit_reason": null,
+        "calibration_fit_status": "complete",
+        "calibration_intercept_slope": {
+          "intercept": -0.1337640116295462,
+          "slope": 1.1207395583233468
+        },
+        "coverage_at_target_risk": [
+          {
+            "coverage": 0.009244098785646063,
+            "n_accepted": 271,
+            "risk": 0.044280442804428,
+            "target_risk": 0.05
+          },
+          {
+            "coverage": 0.025685632419156775,
+            "n_accepted": 753,
+            "risk": 0.09827357237715806,
+            "target_risk": 0.1
+          },
+          {
+            "coverage": 0.2903875017055533,
+            "n_accepted": 8513,
+            "risk": 0.1999295195583226,
+            "target_risk": 0.2
+          }
+        ],
+        "ece_bin_sensitivity": {
+          "10": 0.028715923812430044,
+          "15": 0.029908615154531325,
+          "20": 0.03164419807746584,
+          "30": 0.034249290973292296
+        },
+        "mce": 0.12543216212951214,
+        "mce_bin_support": [
+          {
+            "bin": 0,
+            "count": 8231,
+            "gap": 0.001996566400483426
+          },
+          {
+            "bin": 1,
+            "count": 1485,
+            "gap": 0.006056119534220375
+          },
+          {
+            "bin": 2,
+            "count": 918,
+            "gap": 0.10051244078704069
+          },
+          {
+            "bin": 3,
+            "count": 1049,
+            "gap": 0.07467417145309557
+          },
+          {
+            "bin": 4,
+            "count": 774,
+            "gap": 0.045339891325877124
+          },
+          {
+            "bin": 5,
+            "count": 775,
+            "gap": 0.052819472306918136
+          },
+          {
+            "bin": 6,
+            "count": 773,
+            "gap": 0.12543216212951214
+          },
+          {
+            "bin": 7,
+            "count": 1038,
+            "gap": 0.098762797462423
+          },
+          {
+            "bin": 8,
+            "count": 1152,
+            "gap": 0.12001342238604007
+          },
+          {
+            "bin": 9,
+            "count": 1368,
+            "gap": 0.011108982210526697
+          },
+          {
+            "bin": 10,
+            "count": 2393,
+            "gap": 0.011366413485000337
+          },
+          {
+            "bin": 11,
+            "count": 9360,
+            "gap": 0.023997315179938083
+          }
+        ],
+        "risk_at_matched_coverage": [
+          {
+            "accepted_accuracy": 0.8108882521489972,
+            "accepted_risk": 0.18911174785100282,
+            "coverage": 0.25,
+            "n_accepted": 7329
+          },
+          {
+            "accepted_accuracy": 0.728407695456406,
+            "accepted_risk": 0.27159230454359395,
+            "coverage": 0.5,
+            "n_accepted": 14658
+          },
+          {
+            "accepted_accuracy": 0.5454131987083276,
+            "accepted_risk": 0.4545868012916724,
+            "coverage": 0.75,
+            "n_accepted": 21987
+          },
+          {
+            "accepted_accuracy": 0.41356255969436484,
+            "accepted_risk": 0.5864374403056352,
+            "coverage": 1.0,
+            "n_accepted": 29316
+          }
+        ],
+        "status": "complete"
+      },
+      "raw": {
+        "ace": 0.3938203312216184,
+        "aurc": 0.31364676320501433,
+        "calibration_fit_reason": null,
+        "calibration_fit_status": "complete",
+        "calibration_intercept_slope": {
+          "intercept": -2.3574106142700493,
+          "slope": 0.6958618120411126
+        },
+        "coverage_at_target_risk": [
+          {
+            "coverage": 0.009244098785646063,
+            "n_accepted": 271,
+            "risk": 0.044280442804428,
+            "target_risk": 0.05
+          },
+          {
+            "coverage": 0.025685632419156775,
+            "n_accepted": 753,
+            "risk": 0.09827357237715806,
+            "target_risk": 0.1
+          },
+          {
+            "coverage": 0.2903875017055533,
+            "n_accepted": 8513,
+            "risk": 0.1999295195583226,
+            "target_risk": 0.2
+          }
+        ],
+        "ece_bin_sensitivity": {
+          "10": 0.39382033122161847,
+          "15": 0.39382033122161847,
+          "20": 0.3938203312216184,
+          "30": 0.3938203312216184
+        },
+        "mce": 0.7050635606088553,
+        "mce_bin_support": [
+          {
+            "bin": 0,
+            "count": 589,
+            "gap": 0.0
+          },
+          {
+            "bin": 1,
+            "count": 26,
+            "gap": 0.10396417430960216
+          },
+          {
+            "bin": 2,
+            "count": 112,
+            "gap": 0.1782441564968654
+          },
+          {
+            "bin": 3,
+            "count": 167,
+            "gap": 0.24284254308946118
+          },
+          {
+            "bin": 4,
+            "count": 271,
+            "gap": 0.3099088900863464
+          },
+          {
+            "bin": 5,
+            "count": 442,
+            "gap": 0.3695910991721563
+          },
+          {
+            "bin": 6,
+            "count": 716,
+            "gap": 0.4387997345967666
+          },
+          {
+            "bin": 7,
+            "count": 1263,
+            "gap": 0.48707515298612325
+          },
+          {
+            "bin": 8,
+            "count": 1757,
+            "gap": 0.5518977670894811
+          },
+          {
+            "bin": 9,
+            "count": 2049,
+            "gap": 0.5895524770530507
+          },
+          {
+            "bin": 10,
+            "count": 1826,
+            "gap": 0.6416373257438559
+          },
+          {
+            "bin": 11,
+            "count": 1566,
+            "gap": 0.7050635606088553
+          },
+          {
+            "bin": 12,
+            "count": 2326,
+            "gap": 0.5966054384091346
+          },
+          {
+            "bin": 13,
+            "count": 3189,
+            "gap": 0.49345666616827993
+          },
+          {
+            "bin": 14,
+            "count": 13017,
+            "gap": 0.22205887339380181
+          }
+        ],
+        "risk_at_matched_coverage": [
+          {
+            "accepted_accuracy": 0.8108882521489972,
+            "accepted_risk": 0.18911174785100282,
+            "coverage": 0.25,
+            "n_accepted": 7329
+          },
+          {
+            "accepted_accuracy": 0.728407695456406,
+            "accepted_risk": 0.27159230454359395,
+            "coverage": 0.5,
+            "n_accepted": 14658
+          },
+          {
+            "accepted_accuracy": 0.5454131987083276,
+            "accepted_risk": 0.4545868012916724,
+            "coverage": 0.75,
+            "n_accepted": 21987
+          },
+          {
+            "accepted_accuracy": 0.41356255969436484,
+            "accepted_risk": 0.5864374403056352,
+            "coverage": 1.0,
+            "n_accepted": 29316
+          }
+        ],
+        "status": "complete"
+      },
+      "scalar_score_temperature": {
+        "ace": 0.235040419080199,
+        "aurc": 0.31364676320501433,
+        "calibration_fit_reason": null,
+        "calibration_fit_status": "complete",
+        "calibration_intercept_slope": {
+          "intercept": -2.357410615036294,
+          "slope": 3.866969537625849
+        },
+        "coverage_at_target_risk": [
+          {
+            "coverage": 0.009244098785646063,
+            "n_accepted": 271,
+            "risk": 0.044280442804428,
+            "target_risk": 0.05
+          },
+          {
+            "coverage": 0.025685632419156775,
+            "n_accepted": 753,
+            "risk": 0.09827357237715806,
+            "target_risk": 0.1
+          },
+          {
+            "coverage": 0.2903875017055533,
+            "n_accepted": 8513,
+            "risk": 0.1999295195583226,
+            "target_risk": 0.2
+          }
+        ],
+        "ece_bin_sensitivity": {
+          "10": 0.22100556124847232,
+          "15": 0.22807501217176812,
+          "20": 0.23137659147986198,
+          "30": 0.23591646883559977
+        },
+        "mce": 0.48629412435244085,
+        "mce_bin_support": [
+          {
+            "bin": 1,
+            "count": 589,
+            "gap": 0.07683815449476827
+          },
+          {
+            "bin": 5,
+            "count": 4,
+            "gap": 0.39274471742144756
+          },
+          {
+            "bin": 6,
+            "count": 465,
+            "gap": 0.4471534140108017
+          },
+          {
+            "bin": 7,
+            "count": 6661,
+            "gap": 0.48629412435244085
+          },
+          {
+            "bin": 8,
+            "count": 6955,
+            "gap": 0.3792836328594673
+          },
+          {
+            "bin": 9,
+            "count": 5397,
+            "gap": 0.02002425489414572
+          },
+          {
+            "bin": 10,
+            "count": 4231,
+            "gap": 0.054301957179987204
+          },
+          {
+            "bin": 11,
+            "count": 2955,
+            "gap": 0.03528275464074526
+          },
+          {
+            "bin": 12,
+            "count": 1764,
+            "gap": 0.05708833287308834
+          },
+          {
+            "bin": 13,
+            "count": 295,
+            "gap": 0.03926235577105941
+          }
+        ],
+        "risk_at_matched_coverage": [
+          {
+            "accepted_accuracy": 0.8108882521489972,
+            "accepted_risk": 0.18911174785100282,
+            "coverage": 0.25,
+            "n_accepted": 7329
+          },
+          {
+            "accepted_accuracy": 0.728407695456406,
+            "accepted_risk": 0.27159230454359395,
+            "coverage": 0.5,
+            "n_accepted": 14658
+          },
+          {
+            "accepted_accuracy": 0.5454131987083276,
+            "accepted_risk": 0.4545868012916724,
+            "coverage": 0.75,
+            "n_accepted": 21987
+          },
+          {
+            "accepted_accuracy": 0.41356255969436484,
+            "accepted_risk": 0.5864374403056352,
+            "coverage": 1.0,
+            "n_accepted": 29316
+          }
+        ],
+        "status": "complete"
+      }
+    },
+    "test_rows": 29316,
+    "validation_rows": 14672
+  },
+  "funsd/clean": {
+    "scores": {
+      "isotonic": {
+        "ace": 0.0707677903892936,
+        "aurc": 0.16109176206834105,
+        "calibration_fit_reason": null,
+        "calibration_fit_status": "complete",
+        "calibration_intercept_slope": {
+          "intercept": 0.8645751408576428,
+          "slope": 0.2621520278539027
+        },
+        "coverage_at_target_risk": [
+          {
+            "coverage": 0.0,
+            "n_accepted": 0,
+            "risk": null,
+            "target_risk": 0.05
+          },
+          {
+            "coverage": 0.03481012658227848,
+            "n_accepted": 44,
+            "risk": 0.09090909090909094,
+            "target_risk": 0.1
+          },
+          {
+            "coverage": 0.9137658227848101,
+            "n_accepted": 1155,
+            "risk": 0.19826839826839826,
+            "target_risk": 0.2
+          }
+        ],
+        "ece_bin_sensitivity": {
+          "10": 0.07126828985563925,
+          "15": 0.0713375796285243,
+          "20": 0.07151592468212734,
+          "30": 0.07142548398858056
+        },
+        "mce": 0.22294207317073172,
+        "mce_bin_support": [
+          {
+            "bin": 2,
+            "count": 2,
+            "gap": 0.1581578313652182
+          },
+          {
+            "bin": 4,
+            "count": 64,
+            "gap": 0.22294207317073172
+          },
+          {
+            "bin": 7,
+            "count": 2,
+            "gap": 0.021895568231680596
+          },
+          {
+            "bin": 8,
+            "count": 41,
+            "gap": 0.13329732499277602
+          },
+          {
+            "bin": 9,
+            "count": 185,
+            "gap": 0.04985633645822318
+          },
+          {
+            "bin": 10,
+            "count": 86,
+            "gap": 0.06306906883760088
+          },
+          {
+            "bin": 11,
+            "count": 186,
+            "gap": 0.04509677639653076
+          },
+          {
+            "bin": 12,
+            "count": 199,
+            "gap": 0.05521968827155921
+          },
+          {
+            "bin": 13,
+            "count": 453,
+            "gap": 0.06873369456150913
+          },
+          {
+            "bin": 14,
+            "count": 46,
+            "gap": 0.10688405797101452
+          }
+        ],
+        "risk_at_matched_coverage": [
+          {
+            "accepted_accuracy": 0.8515259233570314,
+            "accepted_risk": 0.14847407664296863,
+            "coverage": 0.25,
+            "n_accepted": 316
+          },
+          {
+            "accepted_accuracy": 0.8433865578615948,
+            "accepted_risk": 0.15661344213840522,
+            "coverage": 0.5,
+            "n_accepted": 632
+          },
+          {
+            "accepted_accuracy": 0.8239731880574694,
+            "accepted_risk": 0.17602681194253056,
+            "coverage": 0.75,
+            "n_accepted": 948
+          },
+          {
+            "accepted_accuracy": 0.7816455696202531,
+            "accepted_risk": 0.2183544303797469,
+            "coverage": 1.0,
+            "n_accepted": 1264
+          }
+        ],
+        "status": "complete"
+      },
+      "platt": {
+        "ace": 0.059815173456392194,
+        "aurc": 0.1664814830520409,
+        "calibration_fit_reason": null,
+        "calibration_fit_status": "complete",
+        "calibration_intercept_slope": {
+          "intercept": -3.471014416971607,
+          "slope": 3.7108792734680334
+        },
+        "coverage_at_target_risk": [
+          {
+            "coverage": 0.005537974683544304,
+            "n_accepted": 7,
+            "risk": 0.0,
+            "target_risk": 0.05
+          },
+          {
+            "coverage": 0.040348101265822785,
+            "n_accepted": 51,
+            "risk": 0.0980392156862745,
+            "target_risk": 0.1
+          },
+          {
+            "coverage": 0.9375,
+            "n_accepted": 1185,
+            "risk": 0.19999999999999996,
+            "target_risk": 0.2
+          }
+        ],
+        "ece_bin_sensitivity": {
+          "10": 0.012840784092526127,
+          "15": 0.014852820305534475,
+          "20": 0.01779263068458726,
+          "30": 0.024024283468799375
+        },
+        "mce": 0.4762435542567264,
+        "mce_bin_support": [
+          {
+            "bin": 7,
+            "count": 2,
+            "gap": 0.4762435542567264
+          },
+          {
+            "bin": 8,
+            "count": 3,
+            "gap": 0.2249990805641931
+          },
+          {
+            "bin": 9,
+            "count": 12,
+            "gap": 0.38805311516746854
+          },
+          {
+            "bin": 10,
+            "count": 11,
+            "gap": 0.33789989134399656
+          },
+          {
+            "bin": 11,
+            "count": 1236,
+            "gap": 0.007097851399025856
+          }
+        ],
+        "risk_at_matched_coverage": [
+          {
+            "accepted_accuracy": 0.819620253164557,
+            "accepted_risk": 0.180379746835443,
+            "coverage": 0.25,
+            "n_accepted": 316
+          },
+          {
+            "accepted_accuracy": 0.8417721518987342,
+            "accepted_risk": 0.15822784810126578,
+            "coverage": 0.5,
+            "n_accepted": 632
+          },
+          {
+            "accepted_accuracy": 0.8280590717299579,
+            "accepted_risk": 0.17194092827004215,
+            "coverage": 0.75,
+            "n_accepted": 948
+          },
+          {
+            "accepted_accuracy": 0.7816455696202531,
+            "accepted_risk": 0.2183544303797469,
+            "coverage": 1.0,
+            "n_accepted": 1264
+          }
+        ],
+        "status": "complete"
+      },
+      "raw": {
+        "ace": 0.20389994542715667,
+        "aurc": 0.1664814830520409,
+        "calibration_fit_reason": null,
+        "calibration_fit_status": "complete",
+        "calibration_intercept_slope": {
+          "intercept": 0.19101081312844648,
+          "slope": 0.16546419607937476
+        },
+        "coverage_at_target_risk": [
+          {
+            "coverage": 0.005537974683544304,
+            "n_accepted": 7,
+            "risk": 0.0,
+            "target_risk": 0.05
+          },
+          {
+            "coverage": 0.040348101265822785,
+            "n_accepted": 51,
+            "risk": 0.0980392156862745,
+            "target_risk": 0.1
+          },
+          {
+            "coverage": 0.9375,
+            "n_accepted": 1185,
+            "risk": 0.19999999999999996,
+            "target_risk": 0.2
+          }
+        ],
+        "ece_bin_sensitivity": {
+          "10": 0.20389994542715664,
+          "15": 0.20389994542715678,
+          "20": 0.20389994542715667,
+          "30": 0.2045292085437458
+        },
+        "mce": 0.7661457402365548,
+        "mce_bin_support": [
+          {
+            "bin": 7,
+            "count": 2,
+            "gap": 0.4936431497335434
+          },
+          {
+            "bin": 8,
+            "count": 1,
+            "gap": 0.5845522880554199
+          },
+          {
+            "bin": 9,
+            "count": 2,
+            "gap": 0.12455993890762329
+          },
+          {
+            "bin": 10,
+            "count": 6,
+            "gap": 0.19686642289161682
+          },
+          {
+            "bin": 11,
+            "count": 7,
+            "gap": 0.7661457402365548
+          },
+          {
+            "bin": 12,
+            "count": 9,
+            "gap": 0.38860586616728043
+          },
+          {
+            "bin": 13,
+            "count": 32,
+            "gap": 0.28785718232393265
+          },
+          {
+            "bin": 14,
+            "count": 1205,
+            "gap": 0.1963945819134535
+          }
+        ],
+        "risk_at_matched_coverage": [
+          {
+            "accepted_accuracy": 0.819620253164557,
+            "accepted_risk": 0.180379746835443,
+            "coverage": 0.25,
+            "n_accepted": 316
+          },
+          {
+            "accepted_accuracy": 0.8417721518987342,
+            "accepted_risk": 0.15822784810126578,
+            "coverage": 0.5,
+            "n_accepted": 632
+          },
+          {
+            "accepted_accuracy": 0.8280590717299579,
+            "accepted_risk": 0.17194092827004215,
+            "coverage": 0.75,
+            "n_accepted": 948
+          },
+          {
+            "accepted_accuracy": 0.7816455696202531,
+            "accepted_risk": 0.2183544303797469,
+            "coverage": 1.0,
+            "n_accepted": 1264
+          }
+        ],
+        "status": "complete"
+      },
+      "scalar_score_temperature": {
+        "ace": 0.04181352254432019,
+        "aurc": 0.1664814830520409,
+        "calibration_fit_reason": null,
+        "calibration_fit_status": "complete",
+        "calibration_intercept_slope": {
+          "intercept": 0.19101081029471967,
+          "slope": 0.7557552562171713
+        },
+        "coverage_at_target_risk": [
+          {
+            "coverage": 0.005537974683544304,
+            "n_accepted": 7,
+            "risk": 0.0,
+            "target_risk": 0.05
+          },
+          {
+            "coverage": 0.040348101265822785,
+            "n_accepted": 51,
+            "risk": 0.0980392156862745,
+            "target_risk": 0.1
+          },
+          {
+            "coverage": 0.9375,
+            "n_accepted": 1185,
+            "risk": 0.19999999999999996,
+            "target_risk": 0.2
+          }
+        ],
+        "ece_bin_sensitivity": {
+          "10": 0.03652034022681424,
+          "15": 0.03758691443136186,
+          "20": 0.036520340226814225,
+          "30": 0.0442073169640696
+        },
+        "mce": 0.3143340936603633,
+        "mce_bin_support": [
+          {
+            "bin": 7,
+            "count": 5,
+            "gap": 0.3143340936603633
+          },
+          {
+            "bin": 8,
+            "count": 22,
+            "gap": 0.25051743439851687
+          },
+          {
+            "bin": 9,
+            "count": 85,
+            "gap": 0.014748583350716493
+          },
+          {
+            "bin": 10,
+            "count": 203,
+            "gap": 0.01796026012998908
+          },
+          {
+            "bin": 11,
+            "count": 241,
+            "gap": 0.03817555749810664
+          },
+          {
+            "bin": 12,
+            "count": 313,
+            "gap": 0.01815548369608233
+          },
+          {
+            "bin": 13,
+            "count": 347,
+            "gap": 0.05286963286322233
+          },
+          {
+            "bin": 14,
+            "count": 48,
+            "gap": 0.04788552223995657
+          }
+        ],
+        "risk_at_matched_coverage": [
+          {
+            "accepted_accuracy": 0.819620253164557,
+            "accepted_risk": 0.180379746835443,
+            "coverage": 0.25,
+            "n_accepted": 316
+          },
+          {
+            "accepted_accuracy": 0.8417721518987342,
+            "accepted_risk": 0.15822784810126578,
+            "coverage": 0.5,
+            "n_accepted": 632
+          },
+          {
+            "accepted_accuracy": 0.8280590717299579,
+            "accepted_risk": 0.17194092827004215,
+            "coverage": 0.75,
+            "n_accepted": 948
+          },
+          {
+            "accepted_accuracy": 0.7816455696202531,
+            "accepted_risk": 0.2183544303797469,
+            "coverage": 1.0,
+            "n_accepted": 1264
+          }
+        ],
+        "status": "complete"
+      }
+    },
+    "test_rows": 1264,
+    "validation_rows": 793
+  },
+  "funsd/full_page": {
+    "scores": {
+      "isotonic": {
+        "ace": 0.0360161019472498,
+        "aurc": 0.305048221299982,
+        "calibration_fit_reason": null,
+        "calibration_fit_status": "complete",
+        "calibration_intercept_slope": {
+          "intercept": -0.018860415739182956,
+          "slope": 0.7469026365489607
+        },
+        "coverage_at_target_risk": [
+          {
+            "coverage": 0.0,
+            "n_accepted": 0,
+            "risk": null,
+            "target_risk": 0.05
+          },
+          {
+            "coverage": 0.0,
+            "n_accepted": 0,
+            "risk": null,
+            "target_risk": 0.1
+          },
+          {
+            "coverage": 0.3891118982028073,
+            "n_accepted": 14831,
+            "risk": 0.19978423572247317,
+            "target_risk": 0.2
+          }
+        ],
+        "ece_bin_sensitivity": {
+          "10": 0.037536233757300363,
+          "15": 0.037598284543114625,
+          "20": 0.03847988229932074,
+          "30": 0.03836932438000192
+        },
+        "mce": 0.13007762810182377,
+        "mce_bin_support": [
+          {
+            "bin": 0,
+            "count": 12196,
+            "gap": 0.008882141185102515
+          },
+          {
+            "bin": 2,
+            "count": 1717,
+            "gap": 0.11870313501028604
+          },
+          {
+            "bin": 3,
+            "count": 2263,
+            "gap": 0.024593237932450857
+          },
+          {
+            "bin": 4,
+            "count": 1028,
+            "gap": 0.0783107942641017
+          },
+          {
+            "bin": 5,
+            "count": 207,
+            "gap": 0.08100213459161909
+          },
+          {
+            "bin": 6,
+            "count": 962,
+            "gap": 0.022811590213740518
+          },
+          {
+            "bin": 7,
+            "count": 945,
+            "gap": 0.07507146723732566
+          },
+          {
+            "bin": 8,
+            "count": 1604,
+            "gap": 0.004521383794128364
+          },
+          {
+            "bin": 9,
+            "count": 2229,
+            "gap": 0.010636834438424225
+          },
+          {
+            "bin": 10,
+            "count": 3128,
+            "gap": 0.06718692640275925
+          },
+          {
+            "bin": 11,
+            "count": 4118,
+            "gap": 0.007278882306246959
+          },
+          {
+            "bin": 12,
+            "count": 2264,
+            "gap": 0.06356687506980419
+          },
+          {
+            "bin": 13,
+            "count": 3856,
+            "gap": 0.06541224454510297
+          },
+          {
+            "bin": 14,
+            "count": 1598,
+            "gap": 0.13007762810182377
+          }
+        ],
+        "risk_at_matched_coverage": [
+          {
+            "accepted_accuracy": 0.8088572086661928,
+            "accepted_risk": 0.19114279133380718,
+            "coverage": 0.25,
+            "n_accepted": 9529
+          },
+          {
+            "accepted_accuracy": 0.7516623894522939,
+            "accepted_risk": 0.2483376105477061,
+            "coverage": 0.5,
+            "n_accepted": 19058
+          },
+          {
+            "accepted_accuracy": 0.5688311891512965,
+            "accepted_risk": 0.4311688108487035,
+            "coverage": 0.75,
+            "n_accepted": 28586
+          },
+          {
+            "accepted_accuracy": 0.42891250163977435,
+            "accepted_risk": 0.5710874983602257,
+            "coverage": 1.0,
+            "n_accepted": 38115
+          }
+        ],
+        "status": "complete"
+      },
+      "platt": {
+        "ace": 0.027722472286797528,
+        "aurc": 0.30511111774228405,
+        "calibration_fit_reason": null,
+        "calibration_fit_status": "complete",
+        "calibration_intercept_slope": {
+          "intercept": -0.11469473160489452,
+          "slope": 1.0372228117328615
+        },
+        "coverage_at_target_risk": [
+          {
+            "coverage": 0.0017053653417289782,
+            "n_accepted": 65,
+            "risk": 0.0,
+            "target_risk": 0.05
+          },
+          {
+            "coverage": 0.005719532992260265,
+            "n_accepted": 218,
+            "risk": 0.09633027522935778,
+            "target_risk": 0.1
+          },
+          {
+            "coverage": 0.3891118982028073,
+            "n_accepted": 14831,
+            "risk": 0.19978423572247317,
+            "target_risk": 0.2
+          }
+        ],
+        "ece_bin_sensitivity": {
+          "10": 0.025586093977906427,
+          "15": 0.026522407771422667,
+          "20": 0.027161718047022564,
+          "30": 0.030065659741450944
+        },
+        "mce": 0.14967332957814294,
+        "mce_bin_support": [
+          {
+            "bin": 0,
+            "count": 11770,
+            "gap": 0.0084455430011172
+          },
+          {
+            "bin": 1,
+            "count": 1517,
+            "gap": 0.058321464182778525
+          },
+          {
+            "bin": 2,
+            "count": 1096,
+            "gap": 0.0768902559589661
+          },
+          {
+            "bin": 3,
+            "count": 673,
+            "gap": 0.01647376337044887
+          },
+          {
+            "bin": 4,
+            "count": 877,
+            "gap": 0.06587623572212117
+          },
+          {
+            "bin": 5,
+            "count": 675,
+            "gap": 0.09703770876009465
+          },
+          {
+            "bin": 6,
+            "count": 693,
+            "gap": 0.03388917667176633
+          },
+          {
+            "bin": 7,
+            "count": 904,
+            "gap": 0.009000913728167081
+          },
+          {
+            "bin": 8,
+            "count": 1257,
+            "gap": 0.14967332957814294
+          },
+          {
+            "bin": 9,
+            "count": 1911,
+            "gap": 0.08631639879017383
+          },
+          {
+            "bin": 10,
+            "count": 2547,
+            "gap": 0.018645084744950746
+          },
+          {
+            "bin": 11,
+            "count": 7632,
+            "gap": 0.005411032730357146
+          },
+          {
+            "bin": 12,
+            "count": 6563,
+            "gap": 0.019944129672958555
+          }
+        ],
+        "risk_at_matched_coverage": [
+          {
+            "accepted_accuracy": 0.8105782348620002,
+            "accepted_risk": 0.1894217651379998,
+            "coverage": 0.25,
+            "n_accepted": 9529
+          },
+          {
+            "accepted_accuracy": 0.7528072200650645,
+            "accepted_risk": 0.2471927799349355,
+            "coverage": 0.5,
+            "n_accepted": 19058
+          },
+          {
+            "accepted_accuracy": 0.568250192401875,
+            "accepted_risk": 0.431749807598125,
+            "coverage": 0.75,
+            "n_accepted": 28586
+          },
+          {
+            "accepted_accuracy": 0.42891250163977435,
+            "accepted_risk": 0.5710874983602257,
+            "coverage": 1.0,
+            "n_accepted": 38115
+          }
+        ],
+        "status": "complete"
+      },
+      "raw": {
+        "ace": 0.3712856902692882,
+        "aurc": 0.30511111774228405,
+        "calibration_fit_reason": null,
+        "calibration_fit_status": "complete",
+        "calibration_intercept_slope": {
+          "intercept": -2.1043150862007494,
+          "slope": 0.5882835208867362
+        },
+        "coverage_at_target_risk": [
+          {
+            "coverage": 0.0017053653417289782,
+            "n_accepted": 65,
+            "risk": 0.0,
+            "target_risk": 0.05
+          },
+          {
+            "coverage": 0.005719532992260265,
+            "n_accepted": 218,
+            "risk": 0.09633027522935778,
+            "target_risk": 0.1
+          },
+          {
+            "coverage": 0.3891118982028073,
+            "n_accepted": 14831,
+            "risk": 0.19978423572247317,
+            "target_risk": 0.2
+          }
+        ],
+        "ece_bin_sensitivity": {
+          "10": 0.3712856902692882,
+          "15": 0.37128569026928815,
+          "20": 0.37128569026928815,
+          "30": 0.3712856902692882
+        },
+        "mce": 0.7239051117104596,
+        "mce_bin_support": [
+          {
+            "bin": 0,
+            "count": 1219,
+            "gap": 0.0
+          },
+          {
+            "bin": 2,
+            "count": 72,
+            "gap": 0.16613421154518923
+          },
+          {
+            "bin": 3,
+            "count": 192,
+            "gap": 0.23765540200596055
+          },
+          {
+            "bin": 4,
+            "count": 424,
+            "gap": 0.3002626381392749
+          },
+          {
+            "bin": 5,
+            "count": 724,
+            "gap": 0.3552773799026869
+          },
+          {
+            "bin": 6,
+            "count": 1571,
+            "gap": 0.4135709665407427
+          },
+          {
+            "bin": 7,
+            "count": 1576,
+            "gap": 0.49208349672141416
+          },
+          {
+            "bin": 8,
+            "count": 2340,
+            "gap": 0.5657185175734707
+          },
+          {
+            "bin": 9,
+            "count": 2002,
+            "gap": 0.6042175708593546
+          },
+          {
+            "bin": 10,
+            "count": 1869,
+            "gap": 0.6134419744827327
+          },
+          {
+            "bin": 11,
+            "count": 2082,
+            "gap": 0.7239051117104596
+          },
+          {
+            "bin": 12,
+            "count": 2184,
+            "gap": 0.6327515995819053
+          },
+          {
+            "bin": 13,
+            "count": 3345,
+            "gap": 0.468753129092389
+          },
+          {
+            "bin": 14,
+            "count": 18515,
+            "gap": 0.22398918239998877
+          }
+        ],
+        "risk_at_matched_coverage": [
+          {
+            "accepted_accuracy": 0.8105782348620002,
+            "accepted_risk": 0.1894217651379998,
+            "coverage": 0.25,
+            "n_accepted": 9529
+          },
+          {
+            "accepted_accuracy": 0.7528072200650645,
+            "accepted_risk": 0.2471927799349355,
+            "coverage": 0.5,
+            "n_accepted": 19058
+          },
+          {
+            "accepted_accuracy": 0.568250192401875,
+            "accepted_risk": 0.431749807598125,
+            "coverage": 0.75,
+            "n_accepted": 28586
+          },
+          {
+            "accepted_accuracy": 0.42891250163977435,
+            "accepted_risk": 0.5710874983602257,
+            "coverage": 1.0,
+            "n_accepted": 38115
+          }
+        ],
+        "status": "complete"
+      },
+      "scalar_score_temperature": {
+        "ace": 0.2289388407479651,
+        "aurc": 0.30511111774228405,
+        "calibration_fit_reason": null,
+        "calibration_fit_status": "complete",
+        "calibration_intercept_slope": {
+          "intercept": -2.1043150862007503,
+          "slope": 2.9545845059515914
+        },
+        "coverage_at_target_risk": [
+          {
+            "coverage": 0.0017053653417289782,
+            "n_accepted": 65,
+            "risk": 0.0,
+            "target_risk": 0.05
+          },
+          {
+            "coverage": 0.005719532992260265,
+            "n_accepted": 218,
+            "risk": 0.09633027522935778,
+            "target_risk": 0.1
+          },
+          {
+            "coverage": 0.3891118982028073,
+            "n_accepted": 14831,
+            "risk": 0.19978423572247317,
+            "target_risk": 0.2
+          }
+        ],
+        "ece_bin_sensitivity": {
+          "10": 0.20995711759725852,
+          "15": 0.22544111687430227,
+          "20": 0.2274542613362045,
+          "30": 0.22829589601332137
+        },
+        "mce": 0.49219970830432974,
+        "mce_bin_support": [
+          {
+            "bin": 0,
+            "count": 1219,
+            "gap": 0.06004214318435301
+          },
+          {
+            "bin": 6,
+            "count": 704,
+            "gap": 0.44989618244663077
+          },
+          {
+            "bin": 7,
+            "count": 8060,
+            "gap": 0.49219970830432974
+          },
+          {
+            "bin": 8,
+            "count": 6922,
+            "gap": 0.4310996477394937
+          },
+          {
+            "bin": 9,
+            "count": 6736,
+            "gap": 0.08260470371819217
+          },
+          {
+            "bin": 10,
+            "count": 4997,
+            "gap": 0.08625746865862594
+          },
+          {
+            "bin": 11,
+            "count": 4049,
+            "gap": 0.027399536281019543
+          },
+          {
+            "bin": 12,
+            "count": 3638,
+            "gap": 0.013763486318330465
+          },
+          {
+            "bin": 13,
+            "count": 1708,
+            "gap": 0.05930770256243911
+          },
+          {
+            "bin": 14,
+            "count": 82,
+            "gap": 0.02200947996008462
+          }
+        ],
+        "risk_at_matched_coverage": [
+          {
+            "accepted_accuracy": 0.8105782348620002,
+            "accepted_risk": 0.1894217651379998,
+            "coverage": 0.25,
+            "n_accepted": 9529
+          },
+          {
+            "accepted_accuracy": 0.7528072200650645,
+            "accepted_risk": 0.2471927799349355,
+            "coverage": 0.5,
+            "n_accepted": 19058
+          },
+          {
+            "accepted_accuracy": 0.568250192401875,
+            "accepted_risk": 0.431749807598125,
+            "coverage": 0.75,
+            "n_accepted": 28586
+          },
+          {
+            "accepted_accuracy": 0.42891250163977435,
+            "accepted_risk": 0.5710874983602257,
+            "coverage": 1.0,
+            "n_accepted": 38115
+          }
+        ],
+        "status": "complete"
+      }
+    },
+    "test_rows": 38115,
+    "validation_rows": 20986
+  },
+  "funsd/tiled": {
+    "scores": {
+      "isotonic": {
+        "ace": 0.045395335649476724,
+        "aurc": 0.2639634276201239,
+        "calibration_fit_reason": null,
+        "calibration_fit_status": "complete",
+        "calibration_intercept_slope": {
+          "intercept": 0.01173146347134343,
+          "slope": 0.791301631752441
+        },
+        "coverage_at_target_risk": [
+          {
+            "coverage": 0.0,
+            "n_accepted": 0,
+            "risk": null,
+            "target_risk": 0.05
+          },
+          {
+            "coverage": 0.0306941855916799,
+            "n_accepted": 1334,
+            "risk": 0.08620689655172409,
+            "target_risk": 0.1
+          },
+          {
+            "coverage": 0.33048020063965394,
+            "n_accepted": 14363,
+            "risk": 0.19912274594444057,
+            "target_risk": 0.2
+          }
+        ],
+        "ece_bin_sensitivity": {
+          "10": 0.04580480690790116,
+          "15": 0.04918995211997363,
+          "20": 0.04950716648013437,
+          "30": 0.0518856441011345
+        },
+        "mce": 0.19569278095044237,
+        "mce_bin_support": [
+          {
+            "bin": 0,
+            "count": 9393,
+            "gap": 0.003970871716271831
+          },
+          {
+            "bin": 1,
+            "count": 1626,
+            "gap": 0.03304421855623636
+          },
+          {
+            "bin": 3,
+            "count": 2922,
+            "gap": 0.014983863363852573
+          },
+          {
+            "bin": 4,
+            "count": 54,
+            "gap": 0.19569278095044237
+          },
+          {
+            "bin": 5,
+            "count": 1878,
+            "gap": 0.05082969358675932
+          },
+          {
+            "bin": 6,
+            "count": 3310,
+            "gap": 0.05011282516830412
+          },
+          {
+            "bin": 7,
+            "count": 974,
+            "gap": 0.0132216835033655
+          },
+          {
+            "bin": 8,
+            "count": 1760,
+            "gap": 0.1395512065746659
+          },
+          {
+            "bin": 9,
+            "count": 5390,
+            "gap": 0.08132304160255022
+          },
+          {
+            "bin": 10,
+            "count": 947,
+            "gap": 0.03829197465681078
+          },
+          {
+            "bin": 11,
+            "count": 846,
+            "gap": 0.0470723184056141
+          },
+          {
+            "bin": 12,
+            "count": 11844,
+            "gap": 0.06261525010592695
+          },
+          {
+            "bin": 13,
+            "count": 185,
+            "gap": 0.05485837514492686
+          },
+          {
+            "bin": 14,
+            "count": 2332,
+            "gap": 0.08853584748296539
+          }
+        ],
+        "risk_at_matched_coverage": [
+          {
+            "accepted_accuracy": 0.805335704231071,
+            "accepted_risk": 0.19466429576892896,
+            "coverage": 0.25,
+            "n_accepted": 10865
+          },
+          {
+            "accepted_accuracy": 0.7775292410142576,
+            "accepted_risk": 0.22247075898574242,
+            "coverage": 0.5,
+            "n_accepted": 21730
+          },
+          {
+            "accepted_accuracy": 0.652810160755921,
+            "accepted_risk": 0.347189839244079,
+            "coverage": 0.75,
+            "n_accepted": 32596
+          },
+          {
+            "accepted_accuracy": 0.49959734014403717,
+            "accepted_risk": 0.5004026598559628,
+            "coverage": 1.0,
+            "n_accepted": 43461
+          }
+        ],
+        "status": "complete"
+      },
+      "platt": {
+        "ace": 0.031146834851158357,
+        "aurc": 0.2642323640307374,
+        "calibration_fit_reason": null,
+        "calibration_fit_status": "complete",
+        "calibration_intercept_slope": {
+          "intercept": -0.025066641275079182,
+          "slope": 1.1190421381172524
+        },
+        "coverage_at_target_risk": [
+          {
+            "coverage": 0.0013805480775868019,
+            "n_accepted": 60,
+            "risk": 0.01666666666666672,
+            "target_risk": 0.05
+          },
+          {
+            "coverage": 0.04859529233105543,
+            "n_accepted": 2112,
+            "risk": 0.09943181818181823,
+            "target_risk": 0.1
+          },
+          {
+            "coverage": 0.3336094429488507,
+            "n_accepted": 14499,
+            "risk": 0.19973791295951449,
+            "target_risk": 0.2
+          }
+        ],
+        "ece_bin_sensitivity": {
+          "10": 0.02922213804990959,
+          "15": 0.030433492310588492,
+          "20": 0.033762491105300434,
+          "30": 0.03164384283988056
+        },
+        "mce": 0.09697432525634864,
+        "mce_bin_support": [
+          {
+            "bin": 0,
+            "count": 8309,
+            "gap": 0.0019230792490018724
+          },
+          {
+            "bin": 1,
+            "count": 1753,
+            "gap": 0.016255764410518667
+          },
+          {
+            "bin": 2,
+            "count": 1458,
+            "gap": 0.01755195263370593
+          },
+          {
+            "bin": 3,
+            "count": 1195,
+            "gap": 0.030743258429190123
+          },
+          {
+            "bin": 4,
+            "count": 1208,
+            "gap": 0.07046537152968183
+          },
+          {
+            "bin": 5,
+            "count": 1040,
+            "gap": 0.09697432525634864
+          },
+          {
+            "bin": 6,
+            "count": 1025,
+            "gap": 0.0958151040713538
+          },
+          {
+            "bin": 7,
+            "count": 1442,
+            "gap": 0.04237142356975887
+          },
+          {
+            "bin": 8,
+            "count": 2086,
+            "gap": 0.07356700084248563
+          },
+          {
+            "bin": 9,
+            "count": 2608,
+            "gap": 0.022420167120357104
+          },
+          {
+            "bin": 10,
+            "count": 5307,
+            "gap": 0.026576889271785142
+          },
+          {
+            "bin": 11,
+            "count": 16030,
+            "gap": 0.03228971899863986
+          }
+        ],
+        "risk_at_matched_coverage": [
+          {
+            "accepted_accuracy": 0.8064427059364934,
+            "accepted_risk": 0.19355729406350664,
+            "coverage": 0.25,
+            "n_accepted": 10865
+          },
+          {
+            "accepted_accuracy": 0.7777266451909802,
+            "accepted_risk": 0.22227335480901977,
+            "coverage": 0.5,
+            "n_accepted": 21730
+          },
+          {
+            "accepted_accuracy": 0.652810160755921,
+            "accepted_risk": 0.347189839244079,
+            "coverage": 0.75,
+            "n_accepted": 32596
+          },
+          {
+            "accepted_accuracy": 0.49959734014403717,
+            "accepted_risk": 0.5004026598559628,
+            "coverage": 1.0,
+            "n_accepted": 43461
+          }
+        ],
+        "status": "complete"
+      },
+      "raw": {
+        "ace": 0.36339425289436966,
+        "aurc": 0.2642323640307374,
+        "calibration_fit_reason": null,
+        "calibration_fit_status": "complete",
+        "calibration_intercept_slope": {
+          "intercept": -1.7594345717946358,
+          "slope": 0.49417478779645796
+        },
+        "coverage_at_target_risk": [
+          {
+            "coverage": 0.0013805480775868019,
+            "n_accepted": 60,
+            "risk": 0.01666666666666672,
+            "target_risk": 0.05
+          },
+          {
+            "coverage": 0.04859529233105543,
+            "n_accepted": 2112,
+            "risk": 0.09943181818181823,
+            "target_risk": 0.1
+          },
+          {
+            "coverage": 0.3336094429488507,
+            "n_accepted": 14499,
+            "risk": 0.19973791295951449,
+            "target_risk": 0.2
+          }
+        ],
+        "ece_bin_sensitivity": {
+          "10": 0.36339425289436966,
+          "15": 0.36339425289436966,
+          "20": 0.36339425289436966,
+          "30": 0.36339425289436966
+        },
+        "mce": 0.6437065043747572,
+        "mce_bin_support": [
+          {
+            "bin": 0,
+            "count": 356,
+            "gap": 0.0
+          },
+          {
+            "bin": 1,
+            "count": 11,
+            "gap": 0.1129420589316975
+          },
+          {
+            "bin": 2,
+            "count": 89,
+            "gap": 0.17703439027405857
+          },
+          {
+            "bin": 3,
+            "count": 139,
+            "gap": 0.24378203048551683
+          },
+          {
+            "bin": 4,
+            "count": 263,
+            "gap": 0.3002599019968011
+          },
+          {
+            "bin": 5,
+            "count": 511,
+            "gap": 0.36752772442048776
+          },
+          {
+            "bin": 6,
+            "count": 929,
+            "gap": 0.43567898827810464
+          },
+          {
+            "bin": 7,
+            "count": 1311,
+            "gap": 0.48757685219668684
+          },
+          {
+            "bin": 8,
+            "count": 1492,
+            "gap": 0.5630709837732623
+          },
+          {
+            "bin": 9,
+            "count": 1755,
+            "gap": 0.5942892534780366
+          },
+          {
+            "bin": 10,
+            "count": 2031,
+            "gap": 0.6437065043747572
+          },
+          {
+            "bin": 11,
+            "count": 2343,
+            "gap": 0.6332230872188019
+          },
+          {
+            "bin": 12,
+            "count": 3094,
+            "gap": 0.6282705525159065
+          },
+          {
+            "bin": 13,
+            "count": 4339,
+            "gap": 0.4832622566704487
+          },
+          {
+            "bin": 14,
+            "count": 24798,
+            "gap": 0.23054384515356452
+          }
+        ],
+        "risk_at_matched_coverage": [
+          {
+            "accepted_accuracy": 0.8064427059364934,
+            "accepted_risk": 0.19355729406350664,
+            "coverage": 0.25,
+            "n_accepted": 10865
+          },
+          {
+            "accepted_accuracy": 0.7777266451909802,
+            "accepted_risk": 0.22227335480901977,
+            "coverage": 0.5,
+            "n_accepted": 21730
+          },
+          {
+            "accepted_accuracy": 0.652810160755921,
+            "accepted_risk": 0.347189839244079,
+            "coverage": 0.75,
+            "n_accepted": 32596
+          },
+          {
+            "accepted_accuracy": 0.49959734014403717,
+            "accepted_risk": 0.5004026598559628,
+            "coverage": 1.0,
+            "n_accepted": 43461
+          }
+        ],
+        "status": "complete"
+      },
+      "scalar_score_temperature": {
+        "ace": 0.18921859604401897,
+        "aurc": 0.2642323640307374,
+        "calibration_fit_reason": null,
+        "calibration_fit_status": "complete",
+        "calibration_intercept_slope": {
+          "intercept": -1.7594345632178285,
+          "slope": 2.924889071679975
+        },
+        "coverage_at_target_risk": [
+          {
+            "coverage": 0.0013805480775868019,
+            "n_accepted": 60,
+            "risk": 0.01666666666666672,
+            "target_risk": 0.05
+          },
+          {
+            "coverage": 0.04859529233105543,
+            "n_accepted": 2112,
+            "risk": 0.09943181818181823,
+            "target_risk": 0.1
+          },
+          {
+            "coverage": 0.3336094429488507,
+            "n_accepted": 14499,
+            "risk": 0.19973791295951449,
+            "target_risk": 0.2
+          }
+        ],
+        "ece_bin_sensitivity": {
+          "10": 0.17298015592941124,
+          "15": 0.17300396687277028,
+          "20": 0.17326257138571283,
+          "30": 0.18401113457181803
+        },
+        "mce": 0.48647158196529466,
+        "mce_bin_support": [
+          {
+            "bin": 1,
+            "count": 356,
+            "gap": 0.08832985081913036
+          },
+          {
+            "bin": 6,
+            "count": 425,
+            "gap": 0.4522057525355987
+          },
+          {
+            "bin": 7,
+            "count": 6709,
+            "gap": 0.48647158196529466
+          },
+          {
+            "bin": 8,
+            "count": 9649,
+            "gap": 0.35047015768343737
+          },
+          {
+            "bin": 9,
+            "count": 9559,
+            "gap": 0.016378283034617525
+          },
+          {
+            "bin": 10,
+            "count": 6298,
+            "gap": 0.07049225641566303
+          },
+          {
+            "bin": 11,
+            "count": 5423,
+            "gap": 0.0007999404619495332
+          },
+          {
+            "bin": 12,
+            "count": 3411,
+            "gap": 0.0037845176192004004
+          },
+          {
+            "bin": 13,
+            "count": 1631,
+            "gap": 0.019681687607346343
+          }
+        ],
+        "risk_at_matched_coverage": [
+          {
+            "accepted_accuracy": 0.8064427059364934,
+            "accepted_risk": 0.19355729406350664,
+            "coverage": 0.25,
+            "n_accepted": 10865
+          },
+          {
+            "accepted_accuracy": 0.7777266451909802,
+            "accepted_risk": 0.22227335480901977,
+            "coverage": 0.5,
+            "n_accepted": 21730
+          },
+          {
+            "accepted_accuracy": 0.652810160755921,
+            "accepted_risk": 0.347189839244079,
+            "coverage": 0.75,
+            "n_accepted": 32596
+          },
+          {
+            "accepted_accuracy": 0.49959734014403717,
+            "accepted_risk": 0.5004026598559628,
+            "coverage": 1.0,
+            "n_accepted": 43461
+          }
+        ],
+        "status": "complete"
+      }
+    },
+    "test_rows": 43461,
+    "validation_rows": 24259
+  },
+  "sroie/base_crops": {
+    "scores": {
+      "isotonic": {
+        "ace": 0.015782540114443168,
+        "aurc": 0.20932135507535862,
+        "calibration_fit_reason": null,
+        "calibration_fit_status": "complete",
+        "calibration_intercept_slope": {
+          "intercept": -0.03591630469376228,
+          "slope": 1.0297599315003796
+        },
+        "coverage_at_target_risk": [
+          {
+            "coverage": 0.0,
+            "n_accepted": 0,
+            "risk": null,
+            "target_risk": 0.05
+          },
+          {
+            "coverage": 0.3958943283175598,
+            "n_accepted": 34887,
+            "risk": 0.09777280935592059,
+            "target_risk": 0.1
+          },
+          {
+            "coverage": 0.5717414493543043,
+            "n_accepted": 50383,
+            "risk": 0.177639283091519,
+            "target_risk": 0.2
+          }
+        ],
+        "ece_bin_sensitivity": {
+          "10": 0.012153265523501499,
+          "15": 0.013670327554958428,
+          "20": 0.017141460510158708,
+          "30": 0.01807185234954509
+        },
+        "mce": 0.3095639264993769,
+        "mce_bin_support": [
+          {
+            "bin": 0,
+            "count": 25007,
+            "gap": 0.0016147369940338434
+          },
+          {
+            "bin": 1,
+            "count": 4925,
+            "gap": 0.027350091414500385
+          },
+          {
+            "bin": 2,
+            "count": 715,
+            "gap": 0.088163044644912
+          },
+          {
+            "bin": 3,
+            "count": 4434,
+            "gap": 0.037653428295759156
+          },
+          {
+            "bin": 4,
+            "count": 2,
+            "gap": 0.3095639264993769
+          },
+          {
+            "bin": 5,
+            "count": 3322,
+            "gap": 0.04366612685572868
+          },
+          {
+            "bin": 6,
+            "count": 1644,
+            "gap": 0.06878022825522423
+          },
+          {
+            "bin": 7,
+            "count": 2171,
+            "gap": 0.049930438783348685
+          },
+          {
+            "bin": 8,
+            "count": 3101,
+            "gap": 0.05276509693424769
+          },
+          {
+            "bin": 9,
+            "count": 806,
+            "gap": 0.01646940463035451
+          },
+          {
+            "bin": 10,
+            "count": 581,
+            "gap": 0.01571069308243178
+          },
+          {
+            "bin": 11,
+            "count": 3115,
+            "gap": 0.012846029527832648
+          },
+          {
+            "bin": 12,
+            "count": 10755,
+            "gap": 0.003758184912177276
+          },
+          {
+            "bin": 13,
+            "count": 27411,
+            "gap": 0.005013281854914231
+          },
+          {
+            "bin": 14,
+            "count": 133,
+            "gap": 0.21468850698174025
+          }
+        ],
+        "risk_at_matched_coverage": [
+          {
+            "accepted_accuracy": 0.9202444547091875,
+            "accepted_risk": 0.07975554529081252,
+            "coverage": 0.25,
+            "n_accepted": 22030
+          },
+          {
+            "accepted_accuracy": 0.8700667326950898,
+            "accepted_risk": 0.12993326730491017,
+            "coverage": 0.5,
+            "n_accepted": 44061
+          },
+          {
+            "accepted_accuracy": 0.6598999268484166,
+            "accepted_risk": 0.3401000731515834,
+            "coverage": 0.75,
+            "n_accepted": 66092
+          },
+          {
+            "accepted_accuracy": 0.4995687796463993,
+            "accepted_risk": 0.5004312203536008,
+            "coverage": 1.0,
+            "n_accepted": 88122
+          }
+        ],
+        "status": "complete"
+      },
+      "platt": {
+        "ace": 0.042835924173000015,
+        "aurc": 0.20941501002433693,
+        "calibration_fit_reason": null,
+        "calibration_fit_status": "complete",
+        "calibration_intercept_slope": {
+          "intercept": -0.08612771715519218,
+          "slope": 1.0941107789031108
+        },
+        "coverage_at_target_risk": [
+          {
+            "coverage": 0.00022695808084246838,
+            "n_accepted": 20,
+            "risk": 0.0,
+            "target_risk": 0.05
+          },
+          {
+            "coverage": 0.4028505934953814,
+            "n_accepted": 35500,
+            "risk": 0.09997183098591544,
+            "target_risk": 0.1
+          },
+          {
+            "coverage": 0.5964004448378385,
+            "n_accepted": 52556,
+            "risk": 0.1998820305959358,
+            "target_risk": 0.2
+          }
+        ],
+        "ece_bin_sensitivity": {
+          "10": 0.041275340815185024,
+          "15": 0.04188688642872303,
+          "20": 0.04243601692563266,
+          "30": 0.04352985602105268
+        },
+        "mce": 0.19056936419517523,
+        "mce_bin_support": [
+          {
+            "bin": 0,
+            "count": 25764,
+            "gap": 0.011048331257157795
+          },
+          {
+            "bin": 1,
+            "count": 2829,
+            "gap": 0.0310728456859439
+          },
+          {
+            "bin": 2,
+            "count": 2251,
+            "gap": 0.07714128316067594
+          },
+          {
+            "bin": 3,
+            "count": 1514,
+            "gap": 0.05352774817628603
+          },
+          {
+            "bin": 4,
+            "count": 1439,
+            "gap": 0.11471198427121881
+          },
+          {
+            "bin": 5,
+            "count": 1608,
+            "gap": 0.1008835967537553
+          },
+          {
+            "bin": 6,
+            "count": 1489,
+            "gap": 0.1437672301764611
+          },
+          {
+            "bin": 7,
+            "count": 1513,
+            "gap": 0.17881345624845013
+          },
+          {
+            "bin": 8,
+            "count": 1981,
+            "gap": 0.19056936419517523
+          },
+          {
+            "bin": 9,
+            "count": 2317,
+            "gap": 0.0978109719508754
+          },
+          {
+            "bin": 10,
+            "count": 3438,
+            "gap": 0.04185379607525108
+          },
+          {
+            "bin": 11,
+            "count": 5403,
+            "gap": 0.0005302227080734578
+          },
+          {
+            "bin": 12,
+            "count": 19959,
+            "gap": 0.026549108996735904
+          },
+          {
+            "bin": 13,
+            "count": 16617,
+            "gap": 0.05844692800477336
+          }
+        ],
+        "risk_at_matched_coverage": [
+          {
+            "accepted_accuracy": 0.9204720835224693,
+            "accepted_risk": 0.07952791647753066,
+            "coverage": 0.25,
+            "n_accepted": 22030
+          },
+          {
+            "accepted_accuracy": 0.8697260615964232,
+            "accepted_risk": 0.13027393840357682,
+            "coverage": 0.5,
+            "n_accepted": 44061
+          },
+          {
+            "accepted_accuracy": 0.6602917145796768,
+            "accepted_risk": 0.33970828542032316,
+            "coverage": 0.75,
+            "n_accepted": 66092
+          },
+          {
+            "accepted_accuracy": 0.4995687796463993,
+            "accepted_risk": 0.5004312203536008,
+            "coverage": 1.0,
+            "n_accepted": 88122
+          }
+        ],
+        "status": "complete"
+      },
+      "raw": {
+        "ace": 0.3138684791698942,
+        "aurc": 0.20941501002433693,
+        "calibration_fit_reason": null,
+        "calibration_fit_status": "complete",
+        "calibration_intercept_slope": {
+          "intercept": -2.5638813982258988,
+          "slope": 0.8884348369754211
+        },
+        "coverage_at_target_risk": [
+          {
+            "coverage": 0.00022695808084246838,
+            "n_accepted": 20,
+            "risk": 0.0,
+            "target_risk": 0.05
+          },
+          {
+            "coverage": 0.4028505934953814,
+            "n_accepted": 35500,
+            "risk": 0.09997183098591544,
+            "target_risk": 0.1
+          },
+          {
+            "coverage": 0.5964004448378385,
+            "n_accepted": 52556,
+            "risk": 0.1998820305959358,
+            "target_risk": 0.2
+          }
+        ],
+        "ece_bin_sensitivity": {
+          "10": 0.31386847916989424,
+          "15": 0.31386847916989424,
+          "20": 0.3138684791698942,
+          "30": 0.3138684791698942
+        },
+        "mce": 0.695356055698332,
+        "mce_bin_support": [
+          {
+            "bin": 0,
+            "count": 2556,
+            "gap": 0.0
+          },
+          {
+            "bin": 1,
+            "count": 33,
+            "gap": 0.09797671843658794
+          },
+          {
+            "bin": 2,
+            "count": 199,
+            "gap": 0.16999091470061833
+          },
+          {
+            "bin": 3,
+            "count": 392,
+            "gap": 0.24152587357984515
+          },
+          {
+            "bin": 4,
+            "count": 850,
+            "gap": 0.26207728599800784
+          },
+          {
+            "bin": 5,
+            "count": 1709,
+            "gap": 0.35271080768617574
+          },
+          {
+            "bin": 6,
+            "count": 2810,
+            "gap": 0.4135035835763313
+          },
+          {
+            "bin": 7,
+            "count": 3846,
+            "gap": 0.4900180582602199
+          },
+          {
+            "bin": 8,
+            "count": 4721,
+            "gap": 0.5564268625936526
+          },
+          {
+            "bin": 9,
+            "count": 4407,
+            "gap": 0.5937678476620998
+          },
+          {
+            "bin": 10,
+            "count": 4097,
+            "gap": 0.6624658751813616
+          },
+          {
+            "bin": 11,
+            "count": 4555,
+            "gap": 0.695356055698332
+          },
+          {
+            "bin": 12,
+            "count": 5320,
+            "gap": 0.6337849671007099
+          },
+          {
+            "bin": 13,
+            "count": 7866,
+            "gap": 0.4871080663635807
+          },
+          {
+            "bin": 14,
+            "count": 44761,
+            "gap": 0.11899760612168764
+          }
+        ],
+        "risk_at_matched_coverage": [
+          {
+            "accepted_accuracy": 0.9204720835224693,
+            "accepted_risk": 0.07952791647753066,
+            "coverage": 0.25,
+            "n_accepted": 22030
+          },
+          {
+            "accepted_accuracy": 0.8697260615964232,
+            "accepted_risk": 0.13027393840357682,
+            "coverage": 0.5,
+            "n_accepted": 44061
+          },
+          {
+            "accepted_accuracy": 0.6602917145796768,
+            "accepted_risk": 0.33970828542032316,
+            "coverage": 0.75,
+            "n_accepted": 66092
+          },
+          {
+            "accepted_accuracy": 0.4995687796463993,
+            "accepted_risk": 0.5004312203536008,
+            "coverage": 1.0,
+            "n_accepted": 88122
+          }
+        ],
+        "status": "complete"
+      },
+      "scalar_score_temperature": {
+        "ace": 0.23322845619570204,
+        "aurc": 0.20941501002433693,
+        "calibration_fit_reason": null,
+        "calibration_fit_status": "complete",
+        "calibration_intercept_slope": {
+          "intercept": -2.563881398225899,
+          "slope": 3.3261556722805485
+        },
+        "coverage_at_target_risk": [
+          {
+            "coverage": 0.00022695808084246838,
+            "n_accepted": 20,
+            "risk": 0.0,
+            "target_risk": 0.05
+          },
+          {
+            "coverage": 0.4028505934953814,
+            "n_accepted": 35500,
+            "risk": 0.09997183098591544,
+            "target_risk": 0.1
+          },
+          {
+            "coverage": 0.5964004448378385,
+            "n_accepted": 52556,
+            "risk": 0.1998820305959358,
+            "target_risk": 0.2
+          }
+        ],
+        "ece_bin_sensitivity": {
+          "10": 0.2288126506558444,
+          "15": 0.23268663495734887,
+          "20": 0.23039691951000404,
+          "30": 0.23268663495734893
+        },
+        "mce": 0.5054939710031837,
+        "mce_bin_support": [
+          {
+            "bin": 0,
+            "count": 2556,
+            "gap": 0.024358838479071006
+          },
+          {
+            "bin": 5,
+            "count": 190,
+            "gap": 0.3865878295754935
+          },
+          {
+            "bin": 6,
+            "count": 2349,
+            "gap": 0.42203704043806967
+          },
+          {
+            "bin": 7,
+            "count": 13591,
+            "gap": 0.48966932039693173
+          },
+          {
+            "bin": 8,
+            "count": 13017,
+            "gap": 0.5054939710031837
+          },
+          {
+            "bin": 9,
+            "count": 11125,
+            "gap": 0.2889729643978702
+          },
+          {
+            "bin": 10,
+            "count": 11766,
+            "gap": 0.04831534008681415
+          },
+          {
+            "bin": 11,
+            "count": 11005,
+            "gap": 0.10810128123463603
+          },
+          {
+            "bin": 12,
+            "count": 8954,
+            "gap": 0.07928900285864648
+          },
+          {
+            "bin": 13,
+            "count": 9961,
+            "gap": 0.03217246789172634
+          },
+          {
+            "bin": 14,
+            "count": 3608,
+            "gap": 0.03859262756284543
+          }
+        ],
+        "risk_at_matched_coverage": [
+          {
+            "accepted_accuracy": 0.9204720835224693,
+            "accepted_risk": 0.07952791647753066,
+            "coverage": 0.25,
+            "n_accepted": 22030
+          },
+          {
+            "accepted_accuracy": 0.8697260615964232,
+            "accepted_risk": 0.13027393840357682,
+            "coverage": 0.5,
+            "n_accepted": 44061
+          },
+          {
+            "accepted_accuracy": 0.6602917145796768,
+            "accepted_risk": 0.33970828542032316,
+            "coverage": 0.75,
+            "n_accepted": 66092
+          },
+          {
+            "accepted_accuracy": 0.4995687796463993,
+            "accepted_risk": 0.5004312203536008,
+            "coverage": 1.0,
+            "n_accepted": 88122
+          }
+        ],
+        "status": "complete"
+      }
+    },
+    "test_rows": 88122,
+    "validation_rows": 97887
+  },
+  "sroie/clean": {
+    "scores": {
+      "isotonic": {
+        "ace": 0.010085383987332483,
+        "aurc": 0.045402448149552466,
+        "calibration_fit_reason": null,
+        "calibration_fit_status": "complete",
+        "calibration_intercept_slope": {
+          "intercept": 0.16904333322944343,
+          "slope": 0.9172422950929073
+        },
+        "coverage_at_target_risk": [
+          {
+            "coverage": 0.41688263606071824,
+            "n_accepted": 1126,
+            "risk": 0.043516873889875685,
+            "target_risk": 0.05
+          },
+          {
+            "coverage": 1.0,
+            "n_accepted": 2701,
+            "risk": 0.07960014809329874,
+            "target_risk": 0.1
+          },
+          {
+            "coverage": 1.0,
+            "n_accepted": 2701,
+            "risk": 0.07960014809329874,
+            "target_risk": 0.2
+          }
+        ],
+        "ece_bin_sensitivity": {
+          "10": 0.004557959925884422,
+          "15": 0.005887244791815613,
+          "20": 0.01073232783807851,
+          "30": 0.010037253926188296
+        },
+        "mce": 0.43542606549419793,
+        "mce_bin_support": [
+          {
+            "bin": 5,
+            "count": 3,
+            "gap": 0.0
+          },
+          {
+            "bin": 6,
+            "count": 1,
+            "gap": 0.43542606549419793
+          },
+          {
+            "bin": 7,
+            "count": 63,
+            "gap": 0.060515873015872856
+          },
+          {
+            "bin": 8,
+            "count": 1,
+            "gap": 0.4251665957748475
+          },
+          {
+            "bin": 9,
+            "count": 13,
+            "gap": 0.0726495726495725
+          },
+          {
+            "bin": 10,
+            "count": 14,
+            "gap": 0.04638075762002147
+          },
+          {
+            "bin": 12,
+            "count": 89,
+            "gap": 0.01812734082397016
+          },
+          {
+            "bin": 13,
+            "count": 279,
+            "gap": 0.024608272574709655
+          },
+          {
+            "bin": 14,
+            "count": 2238,
+            "gap": 0.0005163266705195957
+          }
+        ],
+        "risk_at_matched_coverage": [
+          {
+            "accepted_accuracy": 0.963282498184459,
+            "accepted_risk": 0.03671750181554101,
+            "coverage": 0.25,
+            "n_accepted": 675
+          },
+          {
+            "accepted_accuracy": 0.9532587263522515,
+            "accepted_risk": 0.046741273647748494,
+            "coverage": 0.5,
+            "n_accepted": 1350
+          },
+          {
+            "accepted_accuracy": 0.9478506040182662,
+            "accepted_risk": 0.05214939598173385,
+            "coverage": 0.75,
+            "n_accepted": 2026
+          },
+          {
+            "accepted_accuracy": 0.9203998519067013,
+            "accepted_risk": 0.07960014809329874,
+            "coverage": 1.0,
+            "n_accepted": 2701
+          }
+        ],
+        "status": "complete"
+      },
+      "platt": {
+        "ace": 0.03766830084003146,
+        "aurc": 0.04511558158112189,
+        "calibration_fit_reason": null,
+        "calibration_fit_status": "complete",
+        "calibration_intercept_slope": {
+          "intercept": -6.752143865336198,
+          "slope": 3.6372353238085915
+        },
+        "coverage_at_target_risk": [
+          {
+            "coverage": 0.6786375416512402,
+            "n_accepted": 1833,
+            "risk": 0.049645390070921946,
+            "target_risk": 0.05
+          },
+          {
+            "coverage": 1.0,
+            "n_accepted": 2701,
+            "risk": 0.07960014809329874,
+            "target_risk": 0.1
+          },
+          {
+            "coverage": 1.0,
+            "n_accepted": 2701,
+            "risk": 0.07960014809329874,
+            "target_risk": 0.2
+          }
+        ],
+        "ece_bin_sensitivity": {
+          "10": 0.0064000382352026736,
+          "15": 0.006654141988663167,
+          "20": 0.006400038235202675,
+          "30": 0.006654141988662987
+        },
+        "mce": 0.5358422727502204,
+        "mce_bin_support": [
+          {
+            "bin": 3,
+            "count": 1,
+            "gap": 0.2408476219309819
+          },
+          {
+            "bin": 8,
+            "count": 1,
+            "gap": 0.5358422727502204
+          },
+          {
+            "bin": 9,
+            "count": 1,
+            "gap": 0.3431671190481528
+          },
+          {
+            "bin": 10,
+            "count": 5,
+            "gap": 0.3086651520924656
+          },
+          {
+            "bin": 11,
+            "count": 4,
+            "gap": 0.25839941286444246
+          },
+          {
+            "bin": 12,
+            "count": 7,
+            "gap": 0.4034803952210891
+          },
+          {
+            "bin": 13,
+            "count": 2682,
+            "gap": 0.00426983382519841
+          }
+        ],
+        "risk_at_matched_coverage": [
+          {
+            "accepted_accuracy": 0.9629629629629629,
+            "accepted_risk": 0.03703703703703709,
+            "coverage": 0.25,
+            "n_accepted": 675
+          },
+          {
+            "accepted_accuracy": 0.9548148148148148,
+            "accepted_risk": 0.04518518518518522,
+            "coverage": 0.5,
+            "n_accepted": 1350
+          },
+          {
+            "accepted_accuracy": 0.9471865745310958,
+            "accepted_risk": 0.05281342546890422,
+            "coverage": 0.75,
+            "n_accepted": 2026
+          },
+          {
+            "accepted_accuracy": 0.9203998519067013,
+            "accepted_risk": 0.07960014809329874,
+            "coverage": 1.0,
+            "n_accepted": 2701
+          }
+        ],
+        "status": "complete"
+      },
+      "raw": {
+        "ace": 0.06644480158249039,
+        "aurc": 0.04511558158112189,
+        "calibration_fit_reason": null,
+        "calibration_fit_status": "complete",
+        "calibration_intercept_slope": {
+          "intercept": 0.8659239243132348,
+          "slope": 0.256173500159838
+        },
+        "coverage_at_target_risk": [
+          {
+            "coverage": 0.6786375416512402,
+            "n_accepted": 1833,
+            "risk": 0.049645390070921946,
+            "target_risk": 0.05
+          },
+          {
+            "coverage": 1.0,
+            "n_accepted": 2701,
+            "risk": 0.07960014809329874,
+            "target_risk": 0.1
+          },
+          {
+            "coverage": 1.0,
+            "n_accepted": 2701,
+            "risk": 0.07960014809329874,
+            "target_risk": 0.2
+          }
+        ],
+        "ece_bin_sensitivity": {
+          "10": 0.06683028454870613,
+          "15": 0.06655411764852473,
+          "20": 0.0669396006147405,
+          "30": 0.06768725620998535
+        },
+        "mce": 0.4914424121379852,
+        "mce_bin_support": [
+          {
+            "bin": 0,
+            "count": 1,
+            "gap": 0.0
+          },
+          {
+            "bin": 5,
+            "count": 1,
+            "gap": 0.3445405066013336
+          },
+          {
+            "bin": 7,
+            "count": 3,
+            "gap": 0.17096953590710956
+          },
+          {
+            "bin": 8,
+            "count": 5,
+            "gap": 0.029526269435882546
+          },
+          {
+            "bin": 9,
+            "count": 2,
+            "gap": 0.1408717930316925
+          },
+          {
+            "bin": 10,
+            "count": 4,
+            "gap": 0.46172238886356354
+          },
+          {
+            "bin": 11,
+            "count": 3,
+            "gap": 0.09767468770345056
+          },
+          {
+            "bin": 12,
+            "count": 14,
+            "gap": 0.4914424121379852
+          },
+          {
+            "bin": 13,
+            "count": 57,
+            "gap": 0.2603323846532587
+          },
+          {
+            "bin": 14,
+            "count": 2611,
+            "gap": 0.059217462431010226
+          }
+        ],
+        "risk_at_matched_coverage": [
+          {
+            "accepted_accuracy": 0.9629629629629629,
+            "accepted_risk": 0.03703703703703709,
+            "coverage": 0.25,
+            "n_accepted": 675
+          },
+          {
+            "accepted_accuracy": 0.9548148148148148,
+            "accepted_risk": 0.04518518518518522,
+            "coverage": 0.5,
+            "n_accepted": 1350
+          },
+          {
+            "accepted_accuracy": 0.9471865745310958,
+            "accepted_risk": 0.05281342546890422,
+            "coverage": 0.75,
+            "n_accepted": 2026
+          },
+          {
+            "accepted_accuracy": 0.9203998519067013,
+            "accepted_risk": 0.07960014809329874,
+            "coverage": 1.0,
+            "n_accepted": 2701
+          }
+        ],
+        "status": "complete"
+      },
+      "scalar_score_temperature": {
+        "ace": 0.0361696135877081,
+        "aurc": 0.04511558158112189,
+        "calibration_fit_reason": null,
+        "calibration_fit_status": "complete",
+        "calibration_intercept_slope": {
+          "intercept": 0.8659239444103728,
+          "slope": 0.6542570018909107
+        },
+        "coverage_at_target_risk": [
+          {
+            "coverage": 0.6786375416512402,
+            "n_accepted": 1833,
+            "risk": 0.049645390070921946,
+            "target_risk": 0.05
+          },
+          {
+            "coverage": 1.0,
+            "n_accepted": 2701,
+            "risk": 0.07960014809329874,
+            "target_risk": 0.1
+          },
+          {
+            "coverage": 1.0,
+            "n_accepted": 2701,
+            "risk": 0.07960014809329874,
+            "target_risk": 0.2
+          }
+        ],
+        "ece_bin_sensitivity": {
+          "10": 0.03249453060275655,
+          "15": 0.03902165046716993,
+          "20": 0.042221712627156224,
+          "30": 0.03977640516203982
+        },
+        "mce": 0.43737688746335174,
+        "mce_bin_support": [
+          {
+            "bin": 0,
+            "count": 1,
+            "gap": 0.004454193480521309
+          },
+          {
+            "bin": 6,
+            "count": 1,
+            "gap": 0.43737688746335174
+          },
+          {
+            "bin": 7,
+            "count": 7,
+            "gap": 0.08688528018915903
+          },
+          {
+            "bin": 8,
+            "count": 7,
+            "gap": 0.14274832522306752
+          },
+          {
+            "bin": 9,
+            "count": 10,
+            "gap": 0.24300386217993963
+          },
+          {
+            "bin": 10,
+            "count": 59,
+            "gap": 0.09565419681246601
+          },
+          {
+            "bin": 11,
+            "count": 261,
+            "gap": 0.05311328449096975
+          },
+          {
+            "bin": 12,
+            "count": 446,
+            "gap": 0.0933403661874731
+          },
+          {
+            "bin": 13,
+            "count": 501,
+            "gap": 0.029640093357246267
+          },
+          {
+            "bin": 14,
+            "count": 1408,
+            "gap": 0.01770775427239002
+          }
+        ],
+        "risk_at_matched_coverage": [
+          {
+            "accepted_accuracy": 0.9629629629629629,
+            "accepted_risk": 0.03703703703703709,
+            "coverage": 0.25,
+            "n_accepted": 675
+          },
+          {
+            "accepted_accuracy": 0.9548148148148148,
+            "accepted_risk": 0.04518518518518522,
+            "coverage": 0.5,
+            "n_accepted": 1350
+          },
+          {
+            "accepted_accuracy": 0.9471865745310958,
+            "accepted_risk": 0.05281342546890422,
+            "coverage": 0.75,
+            "n_accepted": 2026
+          },
+          {
+            "accepted_accuracy": 0.9203998519067013,
+            "accepted_risk": 0.07960014809329874,
+            "coverage": 1.0,
+            "n_accepted": 2701
+          }
+        ],
+        "status": "complete"
+      }
+    },
+    "test_rows": 2701,
+    "validation_rows": 2755
+  },
+  "sroie/full_page": {
+    "scores": {
+      "isotonic": {
+        "ace": 0.013508892716679913,
+        "aurc": 0.17415137088566487,
+        "calibration_fit_reason": null,
+        "calibration_fit_status": "complete",
+        "calibration_intercept_slope": {
+          "intercept": 0.04663989130838295,
+          "slope": 1.0061621458204684
+        },
+        "coverage_at_target_risk": [
+          {
+            "coverage": 0.0,
+            "n_accepted": 0,
+            "risk": null,
+            "target_risk": 0.05
+          },
+          {
+            "coverage": 0.4309190241791529,
+            "n_accepted": 39832,
+            "risk": 0.0949738903394256,
+            "target_risk": 0.1
+          },
+          {
+            "coverage": 0.658971168929518,
+            "n_accepted": 60912,
+            "risk": 0.19519963225636983,
+            "target_risk": 0.2
+          }
+        ],
+        "ece_bin_sensitivity": {
+          "10": 0.011186167781675234,
+          "15": 0.010741835919425798,
+          "20": 0.012862948636661861,
+          "30": 0.012551556038658743
+        },
+        "mce": 0.10169093263446471,
+        "mce_bin_support": [
+          {
+            "bin": 0,
+            "count": 23514,
+            "gap": 0.010125725938396939
+          },
+          {
+            "bin": 1,
+            "count": 3367,
+            "gap": 0.0002540164202981532
+          },
+          {
+            "bin": 2,
+            "count": 2437,
+            "gap": 0.0062651016978143015
+          },
+          {
+            "bin": 3,
+            "count": 2205,
+            "gap": 0.03824891001014119
+          },
+          {
+            "bin": 4,
+            "count": 1229,
+            "gap": 0.031598140529578655
+          },
+          {
+            "bin": 5,
+            "count": 4005,
+            "gap": 0.0015866838948830897
+          },
+          {
+            "bin": 6,
+            "count": 1605,
+            "gap": 0.02609112447192441
+          },
+          {
+            "bin": 7,
+            "count": 2349,
+            "gap": 0.10169093263446471
+          },
+          {
+            "bin": 9,
+            "count": 3782,
+            "gap": 0.04600218058658789
+          },
+          {
+            "bin": 10,
+            "count": 1737,
+            "gap": 0.027709339860640947
+          },
+          {
+            "bin": 11,
+            "count": 3778,
+            "gap": 0.022743565259581322
+          },
+          {
+            "bin": 12,
+            "count": 7507,
+            "gap": 0.0002153415934929015
+          },
+          {
+            "bin": 13,
+            "count": 23828,
+            "gap": 0.00014026107700804147
+          },
+          {
+            "bin": 14,
+            "count": 11092,
+            "gap": 0.0013911649298159467
+          }
+        ],
+        "risk_at_matched_coverage": [
+          {
+            "accepted_accuracy": 0.9282819434502861,
+            "accepted_risk": 0.07171805654971386,
+            "coverage": 0.25,
+            "n_accepted": 23109
+          },
+          {
+            "accepted_accuracy": 0.8889331534878039,
+            "accepted_risk": 0.11106684651219612,
+            "coverage": 0.5,
+            "n_accepted": 46218
+          },
+          {
+            "accepted_accuracy": 0.7270244548751821,
+            "accepted_risk": 0.2729755451248179,
+            "coverage": 0.75,
+            "n_accepted": 69326
+          },
+          {
+            "accepted_accuracy": 0.5496078325309677,
+            "accepted_risk": 0.4503921674690323,
+            "coverage": 1.0,
+            "n_accepted": 92435
+          }
+        ],
+        "status": "complete"
+      },
+      "platt": {
+        "ace": 0.03557055914332928,
+        "aurc": 0.17454359985091847,
+        "calibration_fit_reason": null,
+        "calibration_fit_status": "complete",
+        "calibration_intercept_slope": {
+          "intercept": -0.050014887413594056,
+          "slope": 1.0986612993044933
+        },
+        "coverage_at_target_risk": [
+          {
+            "coverage": 0.00031373397522583435,
+            "n_accepted": 29,
+            "risk": 0.0,
+            "target_risk": 0.05
+          },
+          {
+            "coverage": 0.4565802996700384,
+            "n_accepted": 42204,
+            "risk": 0.09999052222538152,
+            "target_risk": 0.1
+          },
+          {
+            "coverage": 0.6660680478173852,
+            "n_accepted": 61568,
+            "risk": 0.1999090436590436,
+            "target_risk": 0.2
+          }
+        ],
+        "ece_bin_sensitivity": {
+          "10": 0.03360450196140294,
+          "15": 0.03509408409997043,
+          "20": 0.03535355995949857,
+          "30": 0.03672394438419763
+        },
+        "mce": 0.17756832325429384,
+        "mce_bin_support": [
+          {
+            "bin": 0,
+            "count": 23008,
+            "gap": 0.007677319836062355
+          },
+          {
+            "bin": 1,
+            "count": 2889,
+            "gap": 0.03273467253398986
+          },
+          {
+            "bin": 2,
+            "count": 1704,
+            "gap": 0.015290130471506569
+          },
+          {
+            "bin": 3,
+            "count": 1502,
+            "gap": 0.0766768642144435
+          },
+          {
+            "bin": 4,
+            "count": 1334,
+            "gap": 0.050795047657029135
+          },
+          {
+            "bin": 5,
+            "count": 1428,
+            "gap": 0.056765818253437905
+          },
+          {
+            "bin": 6,
+            "count": 1750,
+            "gap": 0.0626158961777965
+          },
+          {
+            "bin": 7,
+            "count": 1675,
+            "gap": 0.11063018538864156
+          },
+          {
+            "bin": 8,
+            "count": 2147,
+            "gap": 0.17756832325429384
+          },
+          {
+            "bin": 9,
+            "count": 2923,
+            "gap": 0.05588869424724929
+          },
+          {
+            "bin": 10,
+            "count": 3658,
+            "gap": 0.022073397425655727
+          },
+          {
+            "bin": 11,
+            "count": 6299,
+            "gap": 0.02176586847470141
+          },
+          {
+            "bin": 12,
+            "count": 16009,
+            "gap": 0.01962822288357957
+          },
+          {
+            "bin": 13,
+            "count": 26109,
+            "gap": 0.05021659466202477
+          }
+        ],
+        "risk_at_matched_coverage": [
+          {
+            "accepted_accuracy": 0.9283396079449565,
+            "accepted_risk": 0.07166039205504349,
+            "coverage": 0.25,
+            "n_accepted": 23109
+          },
+          {
+            "accepted_accuracy": 0.888939374269765,
+            "accepted_risk": 0.11106062573023501,
+            "coverage": 0.5,
+            "n_accepted": 46218
+          },
+          {
+            "accepted_accuracy": 0.726870149727375,
+            "accepted_risk": 0.27312985027262504,
+            "coverage": 0.75,
+            "n_accepted": 69326
+          },
+          {
+            "accepted_accuracy": 0.5496078325309677,
+            "accepted_risk": 0.4503921674690323,
+            "coverage": 1.0,
+            "n_accepted": 92435
+          }
+        ],
+        "status": "complete"
+      },
+      "raw": {
+        "ace": 0.29509232202057667,
+        "aurc": 0.17454359985091847,
+        "calibration_fit_reason": null,
+        "calibration_fit_status": "complete",
+        "calibration_intercept_slope": {
+          "intercept": -2.3923767169541788,
+          "slope": 0.8547879614713524
+        },
+        "coverage_at_target_risk": [
+          {
+            "coverage": 0.00031373397522583435,
+            "n_accepted": 29,
+            "risk": 0.0,
+            "target_risk": 0.05
+          },
+          {
+            "coverage": 0.4565802996700384,
+            "n_accepted": 42204,
+            "risk": 0.09999052222538152,
+            "target_risk": 0.1
+          },
+          {
+            "coverage": 0.6660680478173852,
+            "n_accepted": 61568,
+            "risk": 0.1999090436590436,
+            "target_risk": 0.2
+          }
+        ],
+        "ece_bin_sensitivity": {
+          "10": 0.2950923220205766,
+          "15": 0.29509232202057667,
+          "20": 0.29509232202057656,
+          "30": 0.29509232202057656
+        },
+        "mce": 0.691967749663508,
+        "mce_bin_support": [
+          {
+            "bin": 0,
+            "count": 1691,
+            "gap": 0.0
+          },
+          {
+            "bin": 1,
+            "count": 19,
+            "gap": 0.1307370811700821
+          },
+          {
+            "bin": 2,
+            "count": 79,
+            "gap": 0.18144659622560574
+          },
+          {
+            "bin": 3,
+            "count": 318,
+            "gap": 0.24027841603793437
+          },
+          {
+            "bin": 4,
+            "count": 525,
+            "gap": 0.25816195289293925
+          },
+          {
+            "bin": 5,
+            "count": 1296,
+            "gap": 0.36142366243825286
+          },
+          {
+            "bin": 6,
+            "count": 2103,
+            "gap": 0.42745035047821356
+          },
+          {
+            "bin": 7,
+            "count": 4141,
+            "gap": 0.48477058972289844
+          },
+          {
+            "bin": 8,
+            "count": 3937,
+            "gap": 0.5572418235933112
+          },
+          {
+            "bin": 9,
+            "count": 4414,
+            "gap": 0.6118836840677974
+          },
+          {
+            "bin": 10,
+            "count": 3630,
+            "gap": 0.6694571962533903
+          },
+          {
+            "bin": 11,
+            "count": 4567,
+            "gap": 0.691967749663508
+          },
+          {
+            "bin": 12,
+            "count": 5047,
+            "gap": 0.6132916216451578
+          },
+          {
+            "bin": 13,
+            "count": 9340,
+            "gap": 0.43902197126019943
+          },
+          {
+            "bin": 14,
+            "count": 51328,
+            "gap": 0.11674950847592669
+          }
+        ],
+        "risk_at_matched_coverage": [
+          {
+            "accepted_accuracy": 0.9283396079449565,
+            "accepted_risk": 0.07166039205504349,
+            "coverage": 0.25,
+            "n_accepted": 23109
+          },
+          {
+            "accepted_accuracy": 0.888939374269765,
+            "accepted_risk": 0.11106062573023501,
+            "coverage": 0.5,
+            "n_accepted": 46218
+          },
+          {
+            "accepted_accuracy": 0.726870149727375,
+            "accepted_risk": 0.27312985027262504,
+            "coverage": 0.75,
+            "n_accepted": 69326
+          },
+          {
+            "accepted_accuracy": 0.5496078325309677,
+            "accepted_risk": 0.4503921674690323,
+            "coverage": 1.0,
+            "n_accepted": 92435
+          }
+        ],
+        "status": "complete"
+      },
+      "scalar_score_temperature": {
+        "ace": 0.20631372044008342,
+        "aurc": 0.17454359985091847,
+        "calibration_fit_reason": null,
+        "calibration_fit_status": "complete",
+        "calibration_intercept_slope": {
+          "intercept": -2.3923767169541783,
+          "slope": 3.166230759686081
+        },
+        "coverage_at_target_risk": [
+          {
+            "coverage": 0.00031373397522583435,
+            "n_accepted": 29,
+            "risk": 0.0,
+            "target_risk": 0.05
+          },
+          {
+            "coverage": 0.4565802996700384,
+            "n_accepted": 42204,
+            "risk": 0.09999052222538152,
+            "target_risk": 0.1
+          },
+          {
+            "coverage": 0.6660680478173852,
+            "n_accepted": 61568,
+            "risk": 0.1999090436590436,
+            "target_risk": 0.2
+          }
+        ],
+        "ece_bin_sensitivity": {
+          "10": 0.2034574716532131,
+          "15": 0.20687676046829315,
+          "20": 0.2043643579706428,
+          "30": 0.20687676046829317
+        },
+        "mce": 0.509045901215538,
+        "mce_bin_support": [
+          {
+            "bin": 0,
+            "count": 1691,
+            "gap": 0.023435795494882505
+          },
+          {
+            "bin": 5,
+            "count": 44,
+            "gap": 0.38148492028390496
+          },
+          {
+            "bin": 6,
+            "count": 1610,
+            "gap": 0.4215609371479699
+          },
+          {
+            "bin": 7,
+            "count": 12023,
+            "gap": 0.49204768310914193
+          },
+          {
+            "bin": 8,
+            "count": 12317,
+            "gap": 0.509045901215538
+          },
+          {
+            "bin": 9,
+            "count": 12458,
+            "gap": 0.25903381691233685
+          },
+          {
+            "bin": 10,
+            "count": 13763,
+            "gap": 0.04333678494197979
+          },
+          {
+            "bin": 11,
+            "count": 11507,
+            "gap": 0.10936467173308306
+          },
+          {
+            "bin": 12,
+            "count": 9432,
+            "gap": 0.06967987322264135
+          },
+          {
+            "bin": 13,
+            "count": 11676,
+            "gap": 0.03350573544773994
+          },
+          {
+            "bin": 14,
+            "count": 5914,
+            "gap": 0.012062402418735019
+          }
+        ],
+        "risk_at_matched_coverage": [
+          {
+            "accepted_accuracy": 0.9283396079449565,
+            "accepted_risk": 0.07166039205504349,
+            "coverage": 0.25,
+            "n_accepted": 23109
+          },
+          {
+            "accepted_accuracy": 0.888939374269765,
+            "accepted_risk": 0.11106062573023501,
+            "coverage": 0.5,
+            "n_accepted": 46218
+          },
+          {
+            "accepted_accuracy": 0.726870149727375,
+            "accepted_risk": 0.27312985027262504,
+            "coverage": 0.75,
+            "n_accepted": 69326
+          },
+          {
+            "accepted_accuracy": 0.5496078325309677,
+            "accepted_risk": 0.4503921674690323,
+            "coverage": 1.0,
+            "n_accepted": 92435
+          }
+        ],
+        "status": "complete"
+      }
+    },
+    "test_rows": 92435,
+    "validation_rows": 106756
+  },
+  "sroie/tiled": {
+    "scores": {
+      "isotonic": {
+        "ace": 0.013291225301437441,
+        "aurc": 0.19649405658738336,
+        "calibration_fit_reason": null,
+        "calibration_fit_status": "complete",
+        "calibration_intercept_slope": {
+          "intercept": -0.011353363188209245,
+          "slope": 1.0084090556227165
+        },
+        "coverage_at_target_risk": [
+          {
+            "coverage": 0.0050834190830496995,
+            "n_accepted": 578,
+            "risk": 0.03460207612456745,
+            "target_risk": 0.05
+          },
+          {
+            "coverage": 0.24598295559483918,
+            "n_accepted": 27969,
+            "risk": 0.09667846544388425,
+            "target_risk": 0.1
+          },
+          {
+            "coverage": 0.6038626949157014,
+            "n_accepted": 68661,
+            "risk": 0.1928168829466509,
+            "target_risk": 0.2
+          }
+        ],
+        "ece_bin_sensitivity": {
+          "10": 0.01310316856335865,
+          "15": 0.01167279145841683,
+          "20": 0.015021737580383233,
+          "30": 0.016024257156410714
+        },
+        "mce": 0.17153457248521364,
+        "mce_bin_support": [
+          {
+            "bin": 0,
+            "count": 18079,
+            "gap": 0.00336429367938609
+          },
+          {
+            "bin": 1,
+            "count": 10763,
+            "gap": 0.003129716216626749
+          },
+          {
+            "bin": 2,
+            "count": 2137,
+            "gap": 0.015807057531558477
+          },
+          {
+            "bin": 3,
+            "count": 3349,
+            "gap": 0.03642994708156683
+          },
+          {
+            "bin": 4,
+            "count": 4235,
+            "gap": 0.004632095631321942
+          },
+          {
+            "bin": 5,
+            "count": 129,
+            "gap": 0.17153457248521364
+          },
+          {
+            "bin": 6,
+            "count": 3675,
+            "gap": 0.03947591655888366
+          },
+          {
+            "bin": 7,
+            "count": 4620,
+            "gap": 0.005558856540751944
+          },
+          {
+            "bin": 8,
+            "count": 365,
+            "gap": 0.018197431417399268
+          },
+          {
+            "bin": 9,
+            "count": 3542,
+            "gap": 0.020106261476953935
+          },
+          {
+            "bin": 10,
+            "count": 1954,
+            "gap": 0.0023286351250496606
+          },
+          {
+            "bin": 11,
+            "count": 16551,
+            "gap": 0.01969127978198093
+          },
+          {
+            "bin": 12,
+            "count": 20215,
+            "gap": 0.005316527373192215
+          },
+          {
+            "bin": 13,
+            "count": 21484,
+            "gap": 0.01518572646879357
+          },
+          {
+            "bin": 14,
+            "count": 2605,
+            "gap": 0.008597359829327078
+          }
+        ],
+        "risk_at_matched_coverage": [
+          {
+            "accepted_accuracy": 0.9022293607532821,
+            "accepted_risk": 0.09777063924671792,
+            "coverage": 0.25,
+            "n_accepted": 28426
+          },
+          {
+            "accepted_accuracy": 0.8447946225142077,
+            "accepted_risk": 0.15520537748579233,
+            "coverage": 0.5,
+            "n_accepted": 56852
+          },
+          {
+            "accepted_accuracy": 0.7146253434956286,
+            "accepted_risk": 0.28537465650437144,
+            "coverage": 0.75,
+            "n_accepted": 85277
+          },
+          {
+            "accepted_accuracy": 0.5478307520469996,
+            "accepted_risk": 0.4521692479530004,
+            "coverage": 1.0,
+            "n_accepted": 113703
+          }
+        ],
+        "status": "complete"
+      },
+      "platt": {
+        "ace": 0.04082071266187166,
+        "aurc": 0.19556158030777568,
+        "calibration_fit_reason": null,
+        "calibration_fit_status": "complete",
+        "calibration_intercept_slope": {
+          "intercept": -0.05495914447957334,
+          "slope": 1.032760733668951
+        },
+        "coverage_at_target_risk": [
+          {
+            "coverage": 0.03004318267767781,
+            "n_accepted": 3416,
+            "risk": 0.049765807962529274,
+            "target_risk": 0.05
+          },
+          {
+            "coverage": 0.2600898832924373,
+            "n_accepted": 29573,
+            "risk": 0.09985459709870492,
+            "target_risk": 0.1
+          },
+          {
+            "coverage": 0.6188842862545403,
+            "n_accepted": 70369,
+            "risk": 0.1999459989484006,
+            "target_risk": 0.2
+          }
+        ],
+        "ece_bin_sensitivity": {
+          "10": 0.03840428119574467,
+          "15": 0.03839094433325829,
+          "20": 0.038404281195744655,
+          "30": 0.04112571473136559
+        },
+        "mce": 0.10588300372738457,
+        "mce_bin_support": [
+          {
+            "bin": 0,
+            "count": 22224,
+            "gap": 0.011253358051792993
+          },
+          {
+            "bin": 1,
+            "count": 3738,
+            "gap": 0.013333881765139638
+          },
+          {
+            "bin": 2,
+            "count": 2670,
+            "gap": 0.015393275533623157
+          },
+          {
+            "bin": 3,
+            "count": 2488,
+            "gap": 0.04389524102026354
+          },
+          {
+            "bin": 4,
+            "count": 2345,
+            "gap": 0.07576919126646131
+          },
+          {
+            "bin": 5,
+            "count": 2400,
+            "gap": 0.09185319890542926
+          },
+          {
+            "bin": 6,
+            "count": 2431,
+            "gap": 0.08818716626550005
+          },
+          {
+            "bin": 7,
+            "count": 2960,
+            "gap": 0.09707965832883131
+          },
+          {
+            "bin": 8,
+            "count": 3576,
+            "gap": 0.09323615920165035
+          },
+          {
+            "bin": 9,
+            "count": 4219,
+            "gap": 0.10588300372738457
+          },
+          {
+            "bin": 10,
+            "count": 6741,
+            "gap": 0.050903036669547985
+          },
+          {
+            "bin": 11,
+            "count": 12190,
+            "gap": 0.020706204966772113
+          },
+          {
+            "bin": 12,
+            "count": 45721,
+            "gap": 0.035856025268633074
+          }
+        ],
+        "risk_at_matched_coverage": [
+          {
+            "accepted_accuracy": 0.9019207767536762,
+            "accepted_risk": 0.09807922324632379,
+            "coverage": 0.25,
+            "n_accepted": 28426
+          },
+          {
+            "accepted_accuracy": 0.8468655456272427,
+            "accepted_risk": 0.1531344543727573,
+            "coverage": 0.5,
+            "n_accepted": 56852
+          },
+          {
+            "accepted_accuracy": 0.714612380829532,
+            "accepted_risk": 0.28538761917046795,
+            "coverage": 0.75,
+            "n_accepted": 85277
+          },
+          {
+            "accepted_accuracy": 0.5478307520469996,
+            "accepted_risk": 0.4521692479530004,
+            "coverage": 1.0,
+            "n_accepted": 113703
+          }
+        ],
+        "status": "complete"
+      },
+      "raw": {
+        "ace": 0.32822009592270845,
+        "aurc": 0.19556158030777568,
+        "calibration_fit_reason": null,
+        "calibration_fit_status": "complete",
+        "calibration_intercept_slope": {
+          "intercept": -2.0814109634300797,
+          "slope": 0.6562763441108092
+        },
+        "coverage_at_target_risk": [
+          {
+            "coverage": 0.03004318267767781,
+            "n_accepted": 3416,
+            "risk": 0.049765807962529274,
+            "target_risk": 0.05
+          },
+          {
+            "coverage": 0.2600898832924373,
+            "n_accepted": 29573,
+            "risk": 0.09985459709870492,
+            "target_risk": 0.1
+          },
+          {
+            "coverage": 0.6188842862545403,
+            "n_accepted": 70369,
+            "risk": 0.1999459989484006,
+            "target_risk": 0.2
+          }
+        ],
+        "ece_bin_sensitivity": {
+          "10": 0.3282200959227084,
+          "15": 0.3282200959227084,
+          "20": 0.32822009592270834,
+          "30": 0.3282200959227084
+        },
+        "mce": 0.6732454229901059,
+        "mce_bin_support": [
+          {
+            "bin": 0,
+            "count": 996,
+            "gap": 6.177521359369937e-05
+          },
+          {
+            "bin": 1,
+            "count": 27,
+            "gap": 0.07638720340198941
+          },
+          {
+            "bin": 2,
+            "count": 104,
+            "gap": 0.17386075997581849
+          },
+          {
+            "bin": 3,
+            "count": 322,
+            "gap": 0.1746264613285568
+          },
+          {
+            "bin": 4,
+            "count": 456,
+            "gap": 0.24949737036960168
+          },
+          {
+            "bin": 5,
+            "count": 1018,
+            "gap": 0.33971827062970295
+          },
+          {
+            "bin": 6,
+            "count": 1586,
+            "gap": 0.4110618735960724
+          },
+          {
+            "bin": 7,
+            "count": 2823,
+            "gap": 0.486873925830133
+          },
+          {
+            "bin": 8,
+            "count": 3660,
+            "gap": 0.5592941431562757
+          },
+          {
+            "bin": 9,
+            "count": 4603,
+            "gap": 0.6059954661585418
+          },
+          {
+            "bin": 10,
+            "count": 5039,
+            "gap": 0.6732454229901059
+          },
+          {
+            "bin": 11,
+            "count": 5770,
+            "gap": 0.6697484519803958
+          },
+          {
+            "bin": 12,
+            "count": 7540,
+            "gap": 0.6325410209536868
+          },
+          {
+            "bin": 13,
+            "count": 12607,
+            "gap": 0.5063230271256962
+          },
+          {
+            "bin": 14,
+            "count": 67152,
+            "gap": 0.17142097733440864
+          }
+        ],
+        "risk_at_matched_coverage": [
+          {
+            "accepted_accuracy": 0.9019207767536762,
+            "accepted_risk": 0.09807922324632379,
+            "coverage": 0.25,
+            "n_accepted": 28426
+          },
+          {
+            "accepted_accuracy": 0.8468655456272427,
+            "accepted_risk": 0.1531344543727573,
+            "coverage": 0.5,
+            "n_accepted": 56852
+          },
+          {
+            "accepted_accuracy": 0.714612380829532,
+            "accepted_risk": 0.28538761917046795,
+            "coverage": 0.75,
+            "n_accepted": 85277
+          },
+          {
+            "accepted_accuracy": 0.5478307520469996,
+            "accepted_risk": 0.4521692479530004,
+            "coverage": 1.0,
+            "n_accepted": 113703
+          }
+        ],
+        "status": "complete"
+      },
+      "scalar_score_temperature": {
+        "ace": 0.1873336269980244,
+        "aurc": 0.19556158030777568,
+        "calibration_fit_reason": null,
+        "calibration_fit_status": "complete",
+        "calibration_intercept_slope": {
+          "intercept": -2.0814109634300797,
+          "slope": 3.00247867410239
+        },
+        "coverage_at_target_risk": [
+          {
+            "coverage": 0.03004318267767781,
+            "n_accepted": 3416,
+            "risk": 0.049765807962529274,
+            "target_risk": 0.05
+          },
+          {
+            "coverage": 0.2600898832924373,
+            "n_accepted": 29573,
+            "risk": 0.09985459709870492,
+            "target_risk": 0.1
+          },
+          {
+            "coverage": 0.6188842862545403,
+            "n_accepted": 70369,
+            "risk": 0.1999459989484006,
+            "target_risk": 0.2
+          }
+        ],
+        "ece_bin_sensitivity": {
+          "10": 0.1769688030707727,
+          "15": 0.18713725243569515,
+          "20": 0.18703238753890278,
+          "30": 0.1871372524356951
+        },
+        "mce": 0.4903949786403941,
+        "mce_bin_support": [
+          {
+            "bin": 0,
+            "count": 995,
+            "gap": 0.046540722788590304
+          },
+          {
+            "bin": 5,
+            "count": 28,
+            "gap": 0.3517259469266647
+          },
+          {
+            "bin": 6,
+            "count": 1113,
+            "gap": 0.39687598729395174
+          },
+          {
+            "bin": 7,
+            "count": 11856,
+            "gap": 0.4903949786403941
+          },
+          {
+            "bin": 8,
+            "count": 19663,
+            "gap": 0.45377891502757134
+          },
+          {
+            "bin": 9,
+            "count": 21164,
+            "gap": 0.14789262151563054
+          },
+          {
+            "bin": 10,
+            "count": 18718,
+            "gap": 0.058113324422612966
+          },
+          {
+            "bin": 11,
+            "count": 12680,
+            "gap": 0.06419496651393441
+          },
+          {
+            "bin": 12,
+            "count": 13768,
+            "gap": 0.04958983288756169
+          },
+          {
+            "bin": 13,
+            "count": 12795,
+            "gap": 0.025467437247581493
+          },
+          {
+            "bin": 14,
+            "count": 923,
+            "gap": 0.0032985034959016613
+          }
+        ],
+        "risk_at_matched_coverage": [
+          {
+            "accepted_accuracy": 0.9019207767536762,
+            "accepted_risk": 0.09807922324632379,
+            "coverage": 0.25,
+            "n_accepted": 28426
+          },
+          {
+            "accepted_accuracy": 0.8468655456272427,
+            "accepted_risk": 0.1531344543727573,
+            "coverage": 0.5,
+            "n_accepted": 56852
+          },
+          {
+            "accepted_accuracy": 0.714612380829532,
+            "accepted_risk": 0.28538761917046795,
+            "coverage": 0.75,
+            "n_accepted": 85277
+          },
+          {
+            "accepted_accuracy": 0.5478307520469996,
+            "accepted_risk": 0.4521692479530004,
+            "coverage": 1.0,
+            "n_accepted": 113703
+          }
+        ],
+        "status": "complete"
+      }
+    },
+    "test_rows": 113703,
+    "validation_rows": 127207
+  }
+}

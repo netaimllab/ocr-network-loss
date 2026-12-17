@@ -1,0 +1,16 @@
+{
+  "amendment": "12.8",
+  "date": "2026-07-21",
+  "original_amendment_sha256": "1f8f4da7dc35ecae12b2f670546cd70dde271da6d699a484ab2efd17aa90b8ed",
+  "source_availability": "Hashes identify privately retained originals; this distribution contains an abridged scientific account, not those originals",
+  "source_protocol_sha256": "2e33129550f1f16850aba33dcf8f344e0672483be745b774ca353e3d542e5b0b",
+  "summary": [
+    "Stream large inputs with existing integrity checks",
+    "Project only fields required by each analysis",
+    "Use test-only headline detection and paired summaries",
+    "Pool observations within each page before computing page summaries",
+    "Distinguish absent generation from a complete partition with no matched rows; the latter is unevaluable",
+    "Leave all generation, matching, labels and score-interface observations unchanged"
+  ],
+  "summary_scope": "Scientific summary; administrative instructions omitted"
+}

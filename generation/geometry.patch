@@ -1,0 +1,59 @@
+--- a/src/docsemharq/codecs/image_codec.py
++++ b/src/docsemharq/codecs/image_codec.py
+@@ -73,15 +73,22 @@
+     return scaled_x1, scaled_y1, scaled_x2, scaled_y2
+ 
+ 
+-def crop_region(img: Any, bbox: tuple[int, int, int, int], pad: int = 0) -> Any:
+-    """Crop a bbox from an image, clamped to bounds, with optional padding."""
++def crop_region_bounds(
++    img: Any, bbox: tuple[int, int, int, int], pad: int = 0,
++) -> tuple[int, int, int, int]:
++    """Return the exact padded, page-clipped crop coordinates."""
+     w, h = img.size
+     x1, y1, x2, y2 = bbox
+     x1 = max(0, min(int(x1) - pad, w - 1))
+     y1 = max(0, min(int(y1) - pad, h - 1))
+     x2 = max(x1 + 1, min(int(x2) + pad, w))
+     y2 = max(y1 + 1, min(int(y2) + pad, h))
+-    return img.crop((x1, y1, x2, y2))
++    return x1, y1, x2, y2
++
++
++def crop_region(img: Any, bbox: tuple[int, int, int, int], pad: int = 0) -> Any:
++    """Crop a bbox from an image, clamped to bounds, with optional padding."""
++    return img.crop(crop_region_bounds(img, bbox, pad))
+ 
+ 
+ def encode_image(img: Any, codec: str = "webp", quality: int = 70) -> bytes:
+--- a/src/docsemharq/codecs/roi.py
++++ b/src/docsemharq/codecs/roi.py
+@@ -334,7 +334,7 @@
+     channel_state: ChannelState,
+     cfg: RoiConfig,
+ ) -> tuple[list[Packet], dict]:
+-    from docsemharq.codecs.image_codec import crop_region, rescale_bbox, resize_to_long_side
++    from docsemharq.codecs.image_codec import crop_region_bounds, rescale_bbox, resize_to_long_side
+ 
+     img_t, scale = resize_to_long_side(image, cfg.transmission_long_side)
+     base_region = Region(image_id, 0, (0, 0, 1, 1), "base", None, 1.0, criticality=1.0)
+@@ -368,7 +368,9 @@
+         if cfg.criticality_aware and region.criticality < cfg.min_criticality:
+             break
+         bbox_t = rescale_bbox(region.bbox_xyxy, scale)
+-        crop = crop_region(img_t, bbox_t, pad=cfg.crop_padding_px)
++        # Encode and place the same padded extent; never squeeze it into the OCR box.
++        crop_bbox = crop_region_bounds(img_t, bbox_t, pad=cfg.crop_padding_px)
++        crop = img_t.crop(crop_bbox)
+         group = "region_high" if region.criticality >= 0.7 else "region_mid"
+         candidate = _fit_real_to_budget(
+             image_id, region, crop, cfg.region_codec, cfg.region_quality_ladder,
+@@ -382,7 +384,7 @@
+         packets.extend(candidate)
+         next_packet_id += len(candidate)
+         remaining -= cost
+-        region_bbox[region.region_id] = [int(v) for v in bbox_t]
++        region_bbox[region.region_id] = list(crop_bbox)
+         region_group[region.region_id] = group
+ 
+     packets, log = _finalize(packets, b_max, t_max_ms, channel_state, cfg, budget_infeasible)

@@ -1,0 +1,22 @@
+{
+  "columns": [
+    "image_id",
+    "gt_id",
+    "split",
+    "reconstruction_mode",
+    "codec",
+    "nominal_budget_bits",
+    "loss_rate",
+    "trace_seed",
+    "raw_conf",
+    "correct",
+    "confidence_interface",
+    "budget_infeasible"
+  ],
+  "gzip_sha256": "e0d602a1a14857f426a99ff10014201ffd40e19b1528c29d1b2d90795f65bd3a",
+  "original_output_sha256": "b7c93d14a618de49eac53db39910a616c5a3182b9ab842e69a15ca1ac4fc750f",
+  "output_sha256": "e82d3573e2d28f6bf317d3d862670cd77403c77606af1ee2eea4e4dcad830e54",
+  "purpose": "numerical_review_projection",
+  "rows": 246410,
+  "status": "complete"
+}

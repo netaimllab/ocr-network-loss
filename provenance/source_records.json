@@ -1,0 +1,569 @@
+{
+  "aggregate_exports": {
+    "results/evidence.json": {
+      "changes": "Clarify scope wording; numerical values unchanged.",
+      "distributed_exporter": "Includes later validation checks; it is not the original exporter.",
+      "original_exporter_sha256": "2d7ba1f9a74c864590324463e06000a3b7c1d978505c208afdf91b01eef8bda9",
+      "original_output_sha256": "4dfee8294f5beb7fa030723ecf83cb17f4eb6e0891f63e45dbacfda9d67d4680",
+      "sha256": "a38bbe6dc511c134ada05754f5be8f289fc7b885243d689435478150bbfa161c"
+    },
+    "results/index.html": {
+      "changes": "Clarify scope wording; numerical values unchanged.",
+      "distributed_exporter": "Includes later validation checks; it is not the original exporter.",
+      "original_exporter_sha256": "2d7ba1f9a74c864590324463e06000a3b7c1d978505c208afdf91b01eef8bda9",
+      "original_output_sha256": "6a64873a2f36c4fac805e2bc67bac03ebfc2dcfabc2d5798d2d27c036700cf06",
+      "sha256": "a74f5a2f1035b79f12b857cef15845f5b0f1828d7b511cd360cb12ccdec0e5f6"
+    }
+  },
+  "code": {
+    "analysis/paper/__init__.py": {
+      "changes": "None.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "3b642b3d94de8cbdab76c74472d6620205896530a12322ce5b7e57dca4f43d72",
+      "sha256": "3b642b3d94de8cbdab76c74472d6620205896530a12322ce5b7e57dca4f43d72"
+    },
+    "analysis/paper/array_condition_appendix.py": {
+      "changes": "None.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "7b9b96eb33eaeff920453f806a2a8a24c7ff4a2bd5e98f4bbfb9a7bf11708d40",
+      "sha256": "7b9b96eb33eaeff920453f806a2a8a24c7ff4a2bd5e98f4bbfb9a7bf11708d40"
+    },
+    "analysis/paper/array_revision_bootstrap.py": {
+      "changes": "Enforce eligibility before declaring holdout equivalence.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "354bb7d3a5cf2dacbaa64351c34a54f7030db47abf6a2398b78e0b64737ba4e8",
+      "sha256": "f55910382dc798bf5b3c1343a284dff0d803917c12d665f0e058be9eb988aafa"
+    },
+    "analysis/paper/array_revision_channel_summary.py": {
+      "changes": "None. Clarify a runtime message or comment.",
+      "reference_source_role": "channel evaluation",
+      "reference_source_sha256": "914baa5015dd289a588fba2640e66551d70e2aeb2524f8614244659ebf551322",
+      "sha256": "223d5c018f2de410f7ed448aefd2f405634385e4f0bef5f1140d875473ae5e69"
+    },
+    "analysis/paper/array_revision_cleval.py": {
+      "changes": "None. Clarify a runtime message or comment.",
+      "reference_source_role": "character-level evaluation",
+      "reference_source_sha256": "bbde0db9fa2eb0e18ac0941b1f4f38b0dc580504d8d65c1e456ed7bd552d57dc",
+      "sha256": "8b94ac3b71e18ed9ee6a5679c112437338f64dd4a6d41d1432cc61fad04fa1c2"
+    },
+    "analysis/paper/array_revision_comparator_tables.py": {
+      "role": "Analysis and reproduction tool.",
+      "sha256": "4756e2f6efe3da032b3d82db4b4d9f8974d445d27f1a866a8000a261ff3afc0e"
+    },
+    "analysis/paper/array_revision_comparators.py": {
+      "role": "Analysis and reproduction tool.",
+      "sha256": "d57aeb07c981bfacca6b4fcdb1a7d217fd25beffaf032432ec99d79c45f6eea1"
+    },
+    "analysis/paper/array_revision_data.py": {
+      "changes": "Comments, docstrings or formatting only.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "1c85ffe5a6c187897bfb8f36443a527430107e9db91d1503402de8ac4f3cab55",
+      "sha256": "c06c25cd5226a42d4e30be27e4af8cde44be5c6df458b9d01b9af485727b21f6"
+    },
+    "analysis/paper/array_revision_diagnostics.py": {
+      "changes": "Clarify documentation and distinguish coded page IDs from private identifiers in the diagnostic report. Numerical calculations are unchanged.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "2ad80ce471862957c9eb3a5fdd5bed6acc02574b610228b2e5b0344d05180101",
+      "sha256": "719c5f6fed97e4da0d879d3802b9d2e36c507c0812f14314dda7ad82a107ad63"
+    },
+    "analysis/paper/array_revision_domain_comparators.py": {
+      "changes": "None. Exact analysis source or regression test.",
+      "role": "Matching sensitivity or secondary domain-transfer reproduction.",
+      "sha256": "8b58df199de3e7892b6dc07bb2797143a517ade00965fc85d24da3f1dc9e134e"
+    },
+    "analysis/paper/array_revision_evidence.py": {
+      "role": "Analysis and reproduction tool.",
+      "sha256": "a22d33cf181088bcad8e01a39f26160ab73641a84cf531157bde7923a66d0408"
+    },
+    "analysis/paper/array_revision_figures.py": {
+      "changes": "Read numerical inputs; include a quantitative marker-size key and omit PDF timestamps.",
+      "reference_source_role": "figure rendering",
+      "reference_source_sha256": "79a9faa09db0b47a85922629acd92e9b0765909c8498d1273cbe33f38eed944b",
+      "sha256": "54ca5d05be5e38fdb5970dc7d3098a1fc87b5ab295ab908c6ca532ce6b6d45e7"
+    },
+    "analysis/paper/array_revision_iou_calibration.py": {
+      "changes": "None. Exact analysis source or regression test.",
+      "role": "Matching sensitivity or secondary domain-transfer reproduction.",
+      "sha256": "68299d05b070390d6e8c4639f21cf4ff01696dae85eea261839dba1b2ce2144a"
+    },
+    "analysis/paper/array_revision_remaining.py": {
+      "changes": "Add numerical-only execution without requiring private detection-generation inputs.",
+      "reference_source_role": "paired condition analysis",
+      "reference_source_sha256": "02330103b02ffe28a7eb33cd7ddc902b5b05de4eb20c46cfd256b0106231c9d8",
+      "sha256": "7c352a35c401d3ccf6b4349982c480abee3d189f1274b20fbc13789be8d2b65c"
+    },
+    "analysis/paper/array_revision_sensitivity_tables.py": {
+      "changes": "None. Exact analysis source or regression test.",
+      "role": "Matching sensitivity or secondary domain-transfer reproduction.",
+      "sha256": "54c50b322ee199187878446fe49e76240ff92a1c999f521e3ff3f5827e5e117d"
+    },
+    "analysis/paper/array_revision_tables.py": {
+      "changes": "Simplify documentation. Describe confidence clipping before the logit transform; numerical calculations are unchanged.",
+      "role": "Analysis and reproduction tool.",
+      "sha256": "6fb9b2704e8c0c6602aa4d487429010101be53b75978c4e30cff7a8f525358ff"
+    },
+    "analysis/paper/array_revision_transfer_tables.py": {
+      "role": "Analysis and reproduction tool.",
+      "sha256": "54e9ed8062ac2dc8aebe773bf916e219dd5dface0effd2c3c103c77ad2d6403f"
+    },
+    "analysis/paper/gt_calibration_report.py": {
+      "changes": "None.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "2902edc4e4e023914f8756cbccf55a75db24410eb2ffaa777b49bf93cfc35db2",
+      "sha256": "2902edc4e4e023914f8756cbccf55a75db24410eb2ffaa777b49bf93cfc35db2"
+    },
+    "analysis/paper/gt_condition_holdout.py": {
+      "changes": "Comments, docstrings or formatting only. Clarify a runtime message or comment.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "fe5b64de53b0c42d4b654bbb38b92a95ecc014a962cee7c2f9caf4df1e58ef5c",
+      "sha256": "40f10dc3210ec8f1c6823160404d2c98c3bdfaecc456111b69820f8c47c39641"
+    },
+    "analysis/paper/gt_crossbackbone_report.py": {
+      "changes": "None.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "81b47381c38734221400acae08170fbf0210267a74f3f4d807e0100df0f7785d",
+      "sha256": "81b47381c38734221400acae08170fbf0210267a74f3f4d807e0100df0f7785d"
+    },
+    "analysis/src/docsemharq/__init__.py": {
+      "changes": "Comments, docstrings or formatting only.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "6e0d2d53c9c3f561e5047f61a8288b3041908260d30ab79a5c8db984030bd208",
+      "sha256": "089c23e7602fc3281d6842395b380f218fa1b5c573156fb711d9f25e117381b7"
+    },
+    "analysis/src/docsemharq/baselines/__init__.py": {
+      "changes": "None.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "9e8121d0402d365884ec444b1e48467b28ed6a42adbb0d7663203c579f748282",
+      "sha256": "9e8121d0402d365884ec444b1e48467b28ed6a42adbb0d7663203c579f748282"
+    },
+    "analysis/src/docsemharq/baselines/full_page.py": {
+      "changes": "Retain zero-retransmission reconstruction, reject nonzero rounds and omit unrelated task evaluators.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "909213c6058bf4a3874564794c4624577573d50bb1a29120022d04ad9760b332",
+      "sha256": "9b8a1bd738e198655c938d43600ac20fc9bc64cca9d3255a72c1beeb9d18d8e8"
+    },
+    "analysis/src/docsemharq/calibration/__init__.py": {
+      "changes": "None.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "51b6eda19e8aeeacab48a074505609851f3ce3c207983d1bf9ed7677947c13e7",
+      "sha256": "51b6eda19e8aeeacab48a074505609851f3ce3c207983d1bf9ed7677947c13e7"
+    },
+    "analysis/src/docsemharq/calibration/calibrators.py": {
+      "changes": "Comments, docstrings or formatting only.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "3bc875b50ac70ecb838863e1546baad945fb237de40fcaee283a116629cf5516",
+      "sha256": "42f926997744d6ffde9f1327d5fad811f91743e12935f66b076ecc1ab17c8163"
+    },
+    "analysis/src/docsemharq/calibration/conditions.py": {
+      "changes": "Comments, docstrings or formatting only.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "3a8fa628cf95cdc0767169a0b8800320ed8e9f715552cd621fb181c2ba012e01",
+      "sha256": "a0e9bfa73aefaa7ac5df7ec1c2e6dcf1e34d4ad7addcc6809bda48cb7002a310"
+    },
+    "analysis/src/docsemharq/calibration/ground_truth.py": {
+      "changes": "Comments, docstrings or formatting only.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "c433a9069ad500e9f218a85744b3aa9b7105efef70ef686bffc9cbf2f2228be3",
+      "sha256": "3cbf6c6e3d08c714e75d69c650b733c963e96da32f500ac88584dbbd94d93cd8"
+    },
+    "analysis/src/docsemharq/calibration/inference.py": {
+      "changes": "None.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "3190a6444828f4f3dbb123d2c988df277656e12794c87e90fbfa0449cb667157",
+      "sha256": "3190a6444828f4f3dbb123d2c988df277656e12794c87e90fbfa0449cb667157"
+    },
+    "analysis/src/docsemharq/calibration/reliability.py": {
+      "changes": "Use stable logistic diagnostics, tie-preserving ACE and explicit MCE bin support. Primary fixed-bin ECE is unchanged.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "904f9f9b00277368acbffaa724c12a3a088663268b1177df77f3b30bac919c46",
+      "sha256": "40c20a7f174fb953d7af8f33670285190d2fe56d202748d33b2ce93d98c748f0"
+    },
+    "analysis/src/docsemharq/codecs/__init__.py": {
+      "changes": "None.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "c12d080a9d1ce8fb7e985b341576c21499cd7fdd05e85ae4c99e02683d3c571a",
+      "sha256": "c12d080a9d1ce8fb7e985b341576c21499cd7fdd05e85ae4c99e02683d3c571a"
+    },
+    "analysis/src/docsemharq/codecs/decode.py": {
+      "changes": "None.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "31e1c6b4ad52ca85064ecdabe1cf7f84a25be12fe71de031751b3b8fcfe15da5",
+      "sha256": "31e1c6b4ad52ca85064ecdabe1cf7f84a25be12fe71de031751b3b8fcfe15da5"
+    },
+    "analysis/src/docsemharq/codecs/image_codec.py": {
+      "changes": "Comments, docstrings or formatting only.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "928fbdc8abf29c805c073ccf64cc5285abc9d3928168c973187bc3025e4ac552",
+      "sha256": "9f03c5550b48e3d0294726cb6f5b7565e31c4d419314d08e70885993d9b1ea2e"
+    },
+    "analysis/src/docsemharq/codecs/roi.py": {
+      "changes": "Comments, docstrings or formatting only.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "35345b693369e3344256056f91e094642123e3ff5ec98c1b7a2a4e26c7c8009e",
+      "sha256": "d27466e9d178a64fcd0eda6bc99fb448ee088182249bec351134300971a14b85"
+    },
+    "analysis/src/docsemharq/core.py": {
+      "changes": "Comments, docstrings or formatting only.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "881fbe5554fc5674bb10edd21d517a591a43ef1674581b9f41d4fda1599c3414",
+      "sha256": "4f499dc152709635229942a94ef4c8f42f287eb1ccac53e4382e69ce9eaf8b08"
+    },
+    "analysis/src/docsemharq/experiments/__init__.py": {
+      "changes": "None.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "5c00e8a4a1c7ccb2228ac5411b56fd95e38c6e849e5e5da7ae7b22978c4b9288",
+      "sha256": "5c00e8a4a1c7ccb2228ac5411b56fd95e38c6e849e5e5da7ae7b22978c4b9288"
+    },
+    "analysis/src/docsemharq/experiments/io.py": {
+      "changes": "Comments, docstrings or formatting only.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "b26d10eb326c816c8358d4c192a66008a453b8941c4403b69266ef040ac3be9b",
+      "sha256": "8340823d0039b6c3886b1dd94459ce0f701ed85aa97a483ffd0e5247eb2041fb"
+    },
+    "analysis/src/docsemharq/experiments/manifests.py": {
+      "changes": "None.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "b4117d1737f7b517e79ae9a270199c88122494b159d3c408e10a94ed00905b0c",
+      "sha256": "b4117d1737f7b517e79ae9a270199c88122494b159d3c408e10a94ed00905b0c"
+    },
+    "analysis/src/docsemharq/ocr/__init__.py": {
+      "changes": "None.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "738d40591865561419977c416862031105182c03488963697a639366c6d42403",
+      "sha256": "738d40591865561419977c416862031105182c03488963697a639366c6d42403"
+    },
+    "analysis/src/docsemharq/ocr/paddle_ocr.py": {
+      "changes": "Comments, docstrings or formatting only.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "88fa81fe3b18023b45addb157d17a90366a418074c45f62ec6cdd983de6dde05",
+      "sha256": "801ac6b9923f5f4484f81964e1637aa7f7491b6f9d0166eac8c1fb6a99234435"
+    },
+    "analysis/src/docsemharq/pipeline/__init__.py": {
+      "changes": "None.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "analysis/src/docsemharq/pipeline/evaluate.py": {
+      "changes": "Retain zero-retransmission reconstruction, reject nonzero rounds and omit unrelated task evaluators.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "cf83461ebf3a2c9cc0491b58c107f2f68a52babeda7d658ef4fc288a38171b3f",
+      "sha256": "57e086dbfb4b11996765c081423b8cf2d22f99e97c1adf7f76d7216fa025ca1a"
+    },
+    "analysis/src/docsemharq/protocol.py": {
+      "changes": "None.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "6fc7013fcbf1fcf0e6c77bf56c2b710ca92d2f7aec28d476611e9e90a09f8f3b",
+      "sha256": "6fc7013fcbf1fcf0e6c77bf56c2b710ca92d2f7aec28d476611e9e90a09f8f3b"
+    },
+    "analysis/src/docsemharq/regions/__init__.py": {
+      "changes": "None.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "eefd0d3b75cb231edbb847998fe5125c824fa2ba78c0ed13cb58f00cc012e9b2",
+      "sha256": "eefd0d3b75cb231edbb847998fe5125c824fa2ba78c0ed13cb58f00cc012e9b2"
+    },
+    "analysis/src/docsemharq/regions/criticality.py": {
+      "changes": "None.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "a6d717add5824d7e65ed9f0ab7702f276b59639ad7935d9baaebb98ddadaec6c",
+      "sha256": "a6d717add5824d7e65ed9f0ab7702f276b59639ad7935d9baaebb98ddadaec6c"
+    },
+    "analysis/src/docsemharq/regions/merge.py": {
+      "changes": "None.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "31fe186f3851359ff6a5de274d58b9e353758adf83b84e5fca5c7b0153d7e497",
+      "sha256": "31fe186f3851359ff6a5de274d58b9e353758adf83b84e5fca5c7b0153d7e497"
+    },
+    "analysis/src/docsemharq/tasks/__init__.py": {
+      "changes": "None.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "be7e69f9973b9fb4014cb4199dff88ba333457999b9ec36bf691a502c4fe711e",
+      "sha256": "be7e69f9973b9fb4014cb4199dff88ba333457999b9ec36bf691a502c4fe711e"
+    },
+    "analysis/src/docsemharq/tasks/ocr_metrics.py": {
+      "changes": "None.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "ce01e3672ec9053c03397f18a57e23b063f5b742b65e31a2a31b6f37e3dfa8cd",
+      "sha256": "ce01e3672ec9053c03397f18a57e23b063f5b742b65e31a2a31b6f37e3dfa8cd"
+    },
+    "analysis/src/docsemharq/transport/__init__.py": {
+      "changes": "None.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "97b2e7f830e99b8774dee569ba2f21f79f6026931f2be6b45b7332b1286bcd06",
+      "sha256": "97b2e7f830e99b8774dee569ba2f21f79f6026931f2be6b45b7332b1286bcd06"
+    },
+    "analysis/src/docsemharq/transport/accounting.py": {
+      "changes": "None.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "ccea2fd6c5be6aa1b05748c3bb5ad6bce1c25d45791b77cce9b34af0a0d143f6",
+      "sha256": "ccea2fd6c5be6aa1b05748c3bb5ad6bce1c25d45791b77cce9b34af0a0d143f6"
+    },
+    "analysis/src/docsemharq/transport/channel.py": {
+      "changes": "None.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "2c7d19f76f140be8b86ced2d755e33153c33ea68180afd86e49a1d7b1278e025",
+      "sha256": "2c7d19f76f140be8b86ced2d755e33153c33ea68180afd86e49a1d7b1278e025"
+    },
+    "analysis/src/docsemharq/transport/packetize.py": {
+      "changes": "None.",
+      "reference_source_role": "primary statistical analysis",
+      "reference_source_sha256": "73cbcce5988dabddf6be18771e8834db9abddadb6855720a691bf42f7d11ffa8",
+      "sha256": "73cbcce5988dabddf6be18771e8834db9abddadb6855720a691bf42f7d11ffa8"
+    },
+    "analysis/tests/test_array_revision_bootstrap.py": {
+      "role": "Regression tests.",
+      "sha256": "a8b0a94b9a6f8d248c92c26d8e300fc60e140533e0088ce656e21756ee809b91"
+    },
+    "analysis/tests/test_array_revision_comparators.py": {
+      "role": "Analysis and reproduction tool.",
+      "sha256": "a94af34615e78cbe0c0297512bd756ac30d2902b98f085aa254d44087884c1dd"
+    },
+    "analysis/tests/test_array_revision_domain_comparators.py": {
+      "changes": "None. Exact analysis source or regression test.",
+      "role": "Matching sensitivity or secondary domain-transfer reproduction.",
+      "sha256": "b145715c6a7482b575e37fea0b3ea097c634017dc6cbea2e970700280c4cd21f"
+    },
+    "analysis/tests/test_array_revision_evidence.py": {
+      "role": "Regression tests.",
+      "sha256": "be37269a0f1095b0444cb2b5575b2066bdebe446cfc0a0eb2ba8cf3c81a7092e"
+    },
+    "analysis/tests/test_array_revision_iou_calibration.py": {
+      "changes": "None. Exact analysis source or regression test.",
+      "role": "Matching sensitivity or secondary domain-transfer reproduction.",
+      "sha256": "9d2cc34dcecc7422d8cc04b1820f0e8f0ad1075b688d9567f32a168e0ec52572"
+    },
+    "analysis/tests/test_array_revision_remaining.py": {
+      "role": "Regression tests.",
+      "sha256": "c32c9ccec58157447e761ab4cf09aa4fa4dce5457afee10508ae0b8836ef880d"
+    },
+    "analysis/tests/test_array_revision_tables.py": {
+      "changes": "Check that the table describes confidence clipping before the logit transform.",
+      "role": "Regression tests.",
+      "sha256": "e91ea9712e5a101c8ef576f2a4a73f65da42f5e0d9541249edc20e159edf5ba3"
+    },
+    "analysis/tests/test_secondary_diagnostics.py": {
+      "role": "Regression tests.",
+      "sha256": "4e89229ed03490f40c82159339ef991e380d7404526783b882080add1ec9a002"
+    },
+    "generation/scripts/array_revision_generate.py": {
+      "changes": "None. Exact frozen execution driver; its self-hash check is retained.",
+      "reference_source_role": "corrected crop generation",
+      "reference_source_sha256": "8a18fb9ede368988476aba3f950b9e64928895246927d63e60b4f1593d10c057",
+      "sha256": "8a18fb9ede368988476aba3f950b9e64928895246927d63e60b4f1593d10c057"
+    },
+    "generation/src/docsemharq/__init__.py": {
+      "changes": "Comments, docstrings or formatting only.",
+      "reference_source_role": "corrected crop generation",
+      "reference_source_sha256": "6e0d2d53c9c3f561e5047f61a8288b3041908260d30ab79a5c8db984030bd208",
+      "sha256": "089c23e7602fc3281d6842395b380f218fa1b5c573156fb711d9f25e117381b7"
+    },
+    "generation/src/docsemharq/baselines/__init__.py": {
+      "changes": "None.",
+      "reference_source_role": "corrected crop generation",
+      "reference_source_sha256": "9e8121d0402d365884ec444b1e48467b28ed6a42adbb0d7663203c579f748282",
+      "sha256": "9e8121d0402d365884ec444b1e48467b28ed6a42adbb0d7663203c579f748282"
+    },
+    "generation/src/docsemharq/baselines/full_page.py": {
+      "changes": "Retain zero-retransmission reconstruction, reject nonzero rounds and omit unrelated task evaluators.",
+      "reference_source_role": "corrected crop generation",
+      "reference_source_sha256": "909213c6058bf4a3874564794c4624577573d50bb1a29120022d04ad9760b332",
+      "sha256": "9b8a1bd738e198655c938d43600ac20fc9bc64cca9d3255a72c1beeb9d18d8e8"
+    },
+    "generation/src/docsemharq/calibration/__init__.py": {
+      "changes": "None.",
+      "reference_source_role": "corrected crop generation",
+      "reference_source_sha256": "51b6eda19e8aeeacab48a074505609851f3ce3c207983d1bf9ed7677947c13e7",
+      "sha256": "51b6eda19e8aeeacab48a074505609851f3ce3c207983d1bf9ed7677947c13e7"
+    },
+    "generation/src/docsemharq/calibration/conditions.py": {
+      "changes": "Comments, docstrings or formatting only.",
+      "reference_source_role": "corrected crop generation",
+      "reference_source_sha256": "3a8fa628cf95cdc0767169a0b8800320ed8e9f715552cd621fb181c2ba012e01",
+      "sha256": "a0e9bfa73aefaa7ac5df7ec1c2e6dcf1e34d4ad7addcc6809bda48cb7002a310"
+    },
+    "generation/src/docsemharq/calibration/ground_truth.py": {
+      "changes": "Comments, docstrings or formatting only.",
+      "reference_source_role": "corrected crop generation",
+      "reference_source_sha256": "c433a9069ad500e9f218a85744b3aa9b7105efef70ef686bffc9cbf2f2228be3",
+      "sha256": "3cbf6c6e3d08c714e75d69c650b733c963e96da32f500ac88584dbbd94d93cd8"
+    },
+    "generation/src/docsemharq/codecs/__init__.py": {
+      "changes": "None.",
+      "reference_source_role": "corrected crop generation",
+      "reference_source_sha256": "c12d080a9d1ce8fb7e985b341576c21499cd7fdd05e85ae4c99e02683d3c571a",
+      "sha256": "c12d080a9d1ce8fb7e985b341576c21499cd7fdd05e85ae4c99e02683d3c571a"
+    },
+    "generation/src/docsemharq/codecs/decode.py": {
+      "changes": "None.",
+      "reference_source_role": "corrected crop generation",
+      "reference_source_sha256": "31e1c6b4ad52ca85064ecdabe1cf7f84a25be12fe71de031751b3b8fcfe15da5",
+      "sha256": "31e1c6b4ad52ca85064ecdabe1cf7f84a25be12fe71de031751b3b8fcfe15da5"
+    },
+    "generation/src/docsemharq/codecs/image_codec.py": {
+      "changes": "Comments, docstrings or formatting only.",
+      "reference_source_role": "corrected crop generation",
+      "reference_source_sha256": "928fbdc8abf29c805c073ccf64cc5285abc9d3928168c973187bc3025e4ac552",
+      "sha256": "9f03c5550b48e3d0294726cb6f5b7565e31c4d419314d08e70885993d9b1ea2e"
+    },
+    "generation/src/docsemharq/codecs/roi.py": {
+      "changes": "Comments, docstrings or formatting only.",
+      "reference_source_role": "corrected crop generation",
+      "reference_source_sha256": "6961c09743acc9298eb7803a0d9427cfe50cb7f1604c31a9ec82cac9fb3ec669",
+      "sha256": "20ccbb109cf7135e769d47c6797162771808efb5bde0274a4572bf2e61342382"
+    },
+    "generation/src/docsemharq/core.py": {
+      "changes": "Comments, docstrings or formatting only.",
+      "reference_source_role": "corrected crop generation",
+      "reference_source_sha256": "881fbe5554fc5674bb10edd21d517a591a43ef1674581b9f41d4fda1599c3414",
+      "sha256": "4f499dc152709635229942a94ef4c8f42f287eb1ccac53e4382e69ce9eaf8b08"
+    },
+    "generation/src/docsemharq/experiments/__init__.py": {
+      "changes": "None.",
+      "reference_source_role": "corrected crop generation",
+      "reference_source_sha256": "5c00e8a4a1c7ccb2228ac5411b56fd95e38c6e849e5e5da7ae7b22978c4b9288",
+      "sha256": "5c00e8a4a1c7ccb2228ac5411b56fd95e38c6e849e5e5da7ae7b22978c4b9288"
+    },
+    "generation/src/docsemharq/experiments/gt_inputs.py": {
+      "changes": "Comments, docstrings or formatting only.",
+      "reference_source_role": "corrected crop generation",
+      "reference_source_sha256": "6341ec6cc5f660b52baae5701f3e1d734267da2997e80c116cb83289a2ae6158",
+      "sha256": "7f7facce150be012b8565f87ac2c038a6883e207f4205fe45fed91aed1f22cb0"
+    },
+    "generation/src/docsemharq/experiments/manifests.py": {
+      "changes": "None.",
+      "reference_source_role": "corrected crop generation",
+      "reference_source_sha256": "b4117d1737f7b517e79ae9a270199c88122494b159d3c408e10a94ed00905b0c",
+      "sha256": "b4117d1737f7b517e79ae9a270199c88122494b159d3c408e10a94ed00905b0c"
+    },
+    "generation/src/docsemharq/experiments/provenance.py": {
+      "changes": "Comments, docstrings or formatting only.",
+      "reference_source_role": "corrected crop generation",
+      "reference_source_sha256": "ef41ae42fb5c3cc42011b7412719d5f39921c27f9bd792a4b4f25d18d7561fb6",
+      "sha256": "263710ba44952beb198eb9c3fad10a875b78929e660ba11830ab53160375584e"
+    },
+    "generation/src/docsemharq/ocr/__init__.py": {
+      "changes": "None.",
+      "reference_source_role": "corrected crop generation",
+      "reference_source_sha256": "738d40591865561419977c416862031105182c03488963697a639366c6d42403",
+      "sha256": "738d40591865561419977c416862031105182c03488963697a639366c6d42403"
+    },
+    "generation/src/docsemharq/ocr/paddle_ocr.py": {
+      "changes": "Comments, docstrings or formatting only.",
+      "reference_source_role": "corrected crop generation",
+      "reference_source_sha256": "88fa81fe3b18023b45addb157d17a90366a418074c45f62ec6cdd983de6dde05",
+      "sha256": "801ac6b9923f5f4484f81964e1637aa7f7491b6f9d0166eac8c1fb6a99234435"
+    },
+    "generation/src/docsemharq/pipeline/__init__.py": {
+      "changes": "None.",
+      "reference_source_role": "corrected crop generation",
+      "reference_source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "generation/src/docsemharq/pipeline/evaluate.py": {
+      "changes": "Retain zero-retransmission reconstruction, reject nonzero rounds and omit unrelated task evaluators.",
+      "reference_source_role": "corrected crop generation",
+      "reference_source_sha256": "cf83461ebf3a2c9cc0491b58c107f2f68a52babeda7d658ef4fc288a38171b3f",
+      "sha256": "57e086dbfb4b11996765c081423b8cf2d22f99e97c1adf7f76d7216fa025ca1a"
+    },
+    "generation/src/docsemharq/protocol.py": {
+      "changes": "None.",
+      "reference_source_role": "corrected crop generation",
+      "reference_source_sha256": "6fc7013fcbf1fcf0e6c77bf56c2b710ca92d2f7aec28d476611e9e90a09f8f3b",
+      "sha256": "6fc7013fcbf1fcf0e6c77bf56c2b710ca92d2f7aec28d476611e9e90a09f8f3b"
+    },
+    "generation/src/docsemharq/regions/__init__.py": {
+      "changes": "None.",
+      "reference_source_role": "corrected crop generation",
+      "reference_source_sha256": "eefd0d3b75cb231edbb847998fe5125c824fa2ba78c0ed13cb58f00cc012e9b2",
+      "sha256": "eefd0d3b75cb231edbb847998fe5125c824fa2ba78c0ed13cb58f00cc012e9b2"
+    },
+    "generation/src/docsemharq/regions/criticality.py": {
+      "changes": "None.",
+      "reference_source_role": "corrected crop generation",
+      "reference_source_sha256": "a6d717add5824d7e65ed9f0ab7702f276b59639ad7935d9baaebb98ddadaec6c",
+      "sha256": "a6d717add5824d7e65ed9f0ab7702f276b59639ad7935d9baaebb98ddadaec6c"
+    },
+    "generation/src/docsemharq/regions/merge.py": {
+      "changes": "None.",
+      "reference_source_role": "corrected crop generation",
+      "reference_source_sha256": "31fe186f3851359ff6a5de274d58b9e353758adf83b84e5fca5c7b0153d7e497",
+      "sha256": "31fe186f3851359ff6a5de274d58b9e353758adf83b84e5fca5c7b0153d7e497"
+    },
+    "generation/src/docsemharq/tasks/__init__.py": {
+      "changes": "None.",
+      "reference_source_role": "corrected crop generation",
+      "reference_source_sha256": "be7e69f9973b9fb4014cb4199dff88ba333457999b9ec36bf691a502c4fe711e",
+      "sha256": "be7e69f9973b9fb4014cb4199dff88ba333457999b9ec36bf691a502c4fe711e"
+    },
+    "generation/src/docsemharq/tasks/ocr_metrics.py": {
+      "changes": "None.",
+      "reference_source_role": "corrected crop generation",
+      "reference_source_sha256": "ce01e3672ec9053c03397f18a57e23b063f5b742b65e31a2a31b6f37e3dfa8cd",
+      "sha256": "ce01e3672ec9053c03397f18a57e23b063f5b742b65e31a2a31b6f37e3dfa8cd"
+    },
+    "generation/src/docsemharq/tasks/trocr_ocr.py": {
+      "changes": "Comments, docstrings or formatting only.",
+      "reference_source_role": "TrOCR score implementation",
+      "reference_source_sha256": "e71b4d2e6840c29abfb3bf22b7da16a45dc79672338055cfda555608026d7e63",
+      "sha256": "27639b2c5a16fda05d5fa052955a86a0033064c189c6690844042219c0c0166a"
+    },
+    "generation/src/docsemharq/transport/__init__.py": {
+      "changes": "None.",
+      "reference_source_role": "corrected crop generation",
+      "reference_source_sha256": "97b2e7f830e99b8774dee569ba2f21f79f6026931f2be6b45b7332b1286bcd06",
+      "sha256": "97b2e7f830e99b8774dee569ba2f21f79f6026931f2be6b45b7332b1286bcd06"
+    },
+    "generation/src/docsemharq/transport/accounting.py": {
+      "changes": "None.",
+      "reference_source_role": "corrected crop generation",
+      "reference_source_sha256": "ccea2fd6c5be6aa1b05748c3bb5ad6bce1c25d45791b77cce9b34af0a0d143f6",
+      "sha256": "ccea2fd6c5be6aa1b05748c3bb5ad6bce1c25d45791b77cce9b34af0a0d143f6"
+    },
+    "generation/src/docsemharq/transport/channel.py": {
+      "changes": "None.",
+      "reference_source_role": "corrected crop generation",
+      "reference_source_sha256": "2c7d19f76f140be8b86ced2d755e33153c33ea68180afd86e49a1d7b1278e025",
+      "sha256": "2c7d19f76f140be8b86ced2d755e33153c33ea68180afd86e49a1d7b1278e025"
+    },
+    "generation/src/docsemharq/transport/packetize.py": {
+      "changes": "None.",
+      "reference_source_role": "corrected crop generation",
+      "reference_source_sha256": "73cbcce5988dabddf6be18771e8834db9abddadb6855720a691bf42f7d11ffa8",
+      "sha256": "73cbcce5988dabddf6be18771e8834db9abddadb6855720a691bf42f7d11ffa8"
+    },
+    "generation/tests/fixtures/legacy_roi.py": {
+      "changes": "Comments, docstrings or formatting only.",
+      "reference_source_role": "corrected crop generation",
+      "reference_source_sha256": "b2f37e4668e69d7828f696281a460d00a282522dbb21885987c7949cbe832532",
+      "sha256": "6157f0bd2620976cdcc91839101469425ad6ac056834e0206ab0cfcb68e78e51"
+    },
+    "generation/tests/test_array_revision_generate.py": {
+      "changes": "None.",
+      "reference_source_role": "corrected crop generation",
+      "reference_source_sha256": "9adcd00ed0e93a90b05ac25caac83732d1b98ee78a8c732742d7d34a94e2a233",
+      "sha256": "9adcd00ed0e93a90b05ac25caac83732d1b98ee78a8c732742d7d34a94e2a233"
+    },
+    "generation/tests/test_array_revision_geometry_identity.py": {
+      "changes": "Use the supplied historical fixture instead of Git lookup; remove an unused import.",
+      "reference_source_role": "corrected crop generation",
+      "reference_source_sha256": "6d446f70e2ca75ea7f11d82a43f1f8418fad47769af25d2ccf38129fa9507b2e",
+      "sha256": "f2887f3c330531b693e21cdb77b0265e5b685f3fc6f72765a012b6e0a9e6137c"
+    },
+    "generation/tests/test_decode.py": {
+      "changes": "None.",
+      "reference_source_role": "corrected crop generation",
+      "reference_source_sha256": "f1a6c95303e06c7e12b66aa09453839264ac6ba1347a92a0f2dc029a6ff31691",
+      "sha256": "f1a6c95303e06c7e12b66aa09453839264ac6ba1347a92a0f2dc029a6ff31691"
+    },
+    "generation/tests/test_generation_source_identity.py": {
+      "role": "Analysis and reproduction tool.",
+      "sha256": "3f34c287c466260567e0643ea67597f2e2051cf1c6d112d048b7b9ded75486e6"
+    },
+    "reproduce_sensitivities.py": {
+      "changes": "None. Exact analysis source or regression test.",
+      "role": "Matching sensitivity or secondary domain-transfer reproduction.",
+      "sha256": "920d78150578c93061d66d459635511ad518aa90435eac852955b2ed868d57a5"
+    }
+  },
+  "description": "Reference-source hashes and implementation changes. Reference sources are retained separately and are not included in this package."
+}

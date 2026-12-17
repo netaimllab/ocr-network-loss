@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite the accompanying article in Array."
+title: "A Detection-Aware Study of Optical Character Recognition Confidence Calibration Under Image Compression and Packet Loss"
+authors:
+  - family-names: Lalfakzuala
+    affiliation: National Institute of Technology Mizoram
+  - family-names: Chhangte
+    given-names: Lalhruaizela
+    affiliation: National Institute of Technology Mizoram
+repository-code: "https://github.com/netaimllab/ocr-network-loss"
+version: "1.0.0"

@@ -1,0 +1,314 @@
+{
+  "conditions": [
+    {
+      "budget_bits": 81920,
+      "budget_fraction": 0.93896484375,
+      "codec": "webp",
+      "dataset": "funsd",
+      "selection_role": "low_gt_count",
+      "total_bits": 76920
+    },
+    {
+      "budget_bits": 163840,
+      "budget_fraction": 0.9119873046875,
+      "codec": "webp",
+      "dataset": "funsd",
+      "selection_role": "low_gt_count",
+      "total_bits": 149420
+    },
+    {
+      "budget_bits": 81920,
+      "budget_fraction": 0.91435546875,
+      "codec": "jpeg",
+      "dataset": "funsd",
+      "selection_role": "low_gt_count",
+      "total_bits": 74904
+    },
+    {
+      "budget_bits": 163840,
+      "budget_fraction": 0.898895263671875,
+      "codec": "jpeg",
+      "dataset": "funsd",
+      "selection_role": "low_gt_count",
+      "total_bits": 147275
+    },
+    {
+      "budget_bits": 81920,
+      "budget_fraction": 0.69755859375,
+      "codec": "jp2",
+      "dataset": "funsd",
+      "selection_role": "low_gt_count",
+      "total_bits": 57144
+    },
+    {
+      "budget_bits": 163840,
+      "budget_fraction": 0.628045654296875,
+      "codec": "jp2",
+      "dataset": "funsd",
+      "selection_role": "low_gt_count",
+      "total_bits": 102899
+    },
+    {
+      "budget_bits": 81920,
+      "budget_fraction": 0.93779296875,
+      "codec": "webp",
+      "dataset": "funsd",
+      "selection_role": "median_gt_count",
+      "total_bits": 76824
+    },
+    {
+      "budget_bits": 163840,
+      "budget_fraction": 0.9493408203125,
+      "codec": "webp",
+      "dataset": "funsd",
+      "selection_role": "median_gt_count",
+      "total_bits": 155540
+    },
+    {
+      "budget_bits": 81920,
+      "budget_fraction": 0.949658203125,
+      "codec": "jpeg",
+      "dataset": "funsd",
+      "selection_role": "median_gt_count",
+      "total_bits": 77796
+    },
+    {
+      "budget_bits": 163840,
+      "budget_fraction": 0.908477783203125,
+      "codec": "jpeg",
+      "dataset": "funsd",
+      "selection_role": "median_gt_count",
+      "total_bits": 148845
+    },
+    {
+      "budget_bits": 81920,
+      "budget_fraction": 0.6544921875,
+      "codec": "jp2",
+      "dataset": "funsd",
+      "selection_role": "median_gt_count",
+      "total_bits": 53616
+    },
+    {
+      "budget_bits": 163840,
+      "budget_fraction": 0.63836669921875,
+      "codec": "jp2",
+      "dataset": "funsd",
+      "selection_role": "median_gt_count",
+      "total_bits": 104590
+    },
+    {
+      "budget_bits": 81920,
+      "budget_fraction": 0.917578125,
+      "codec": "webp",
+      "dataset": "funsd",
+      "selection_role": "high_gt_count",
+      "total_bits": 75168
+    },
+    {
+      "budget_bits": 163840,
+      "budget_fraction": 0.884173583984375,
+      "codec": "webp",
+      "dataset": "funsd",
+      "selection_role": "high_gt_count",
+      "total_bits": 144863
+    },
+    {
+      "budget_bits": 81920,
+      "budget_fraction": 0.969140625,
+      "codec": "jpeg",
+      "dataset": "funsd",
+      "selection_role": "high_gt_count",
+      "total_bits": 79392
+    },
+    {
+      "budget_bits": 163840,
+      "budget_fraction": 0.921746826171875,
+      "codec": "jpeg",
+      "dataset": "funsd",
+      "selection_role": "high_gt_count",
+      "total_bits": 151019
+    },
+    {
+      "budget_bits": 81920,
+      "budget_fraction": 0.693603515625,
+      "codec": "jp2",
+      "dataset": "funsd",
+      "selection_role": "high_gt_count",
+      "total_bits": 56820
+    },
+    {
+      "budget_bits": 163840,
+      "budget_fraction": 0.686700439453125,
+      "codec": "jp2",
+      "dataset": "funsd",
+      "selection_role": "high_gt_count",
+      "total_bits": 112509
+    },
+    {
+      "budget_bits": 81920,
+      "budget_fraction": 0.93720703125,
+      "codec": "webp",
+      "dataset": "sroie",
+      "selection_role": "low_gt_count",
+      "total_bits": 76776
+    },
+    {
+      "budget_bits": 163840,
+      "budget_fraction": 0.900128173828125,
+      "codec": "webp",
+      "dataset": "sroie",
+      "selection_role": "low_gt_count",
+      "total_bits": 147477
+    },
+    {
+      "budget_bits": 81920,
+      "budget_fraction": 0.933837890625,
+      "codec": "jpeg",
+      "dataset": "sroie",
+      "selection_role": "low_gt_count",
+      "total_bits": 76500
+    },
+    {
+      "budget_bits": 163840,
+      "budget_fraction": 0.8952392578125,
+      "codec": "jpeg",
+      "dataset": "sroie",
+      "selection_role": "low_gt_count",
+      "total_bits": 146676
+    },
+    {
+      "budget_bits": 81920,
+      "budget_fraction": 0.88916015625,
+      "codec": "jp2",
+      "dataset": "sroie",
+      "selection_role": "low_gt_count",
+      "total_bits": 72840
+    },
+    {
+      "budget_bits": 163840,
+      "budget_fraction": 0.8016357421875,
+      "codec": "jp2",
+      "dataset": "sroie",
+      "selection_role": "low_gt_count",
+      "total_bits": 131340
+    },
+    {
+      "budget_bits": 81920,
+      "budget_fraction": 0.90908203125,
+      "codec": "webp",
+      "dataset": "sroie",
+      "selection_role": "median_gt_count",
+      "total_bits": 74472
+    },
+    {
+      "budget_bits": 163840,
+      "budget_fraction": 0.928399658203125,
+      "codec": "webp",
+      "dataset": "sroie",
+      "selection_role": "median_gt_count",
+      "total_bits": 152109
+    },
+    {
+      "budget_bits": 81920,
+      "budget_fraction": 0.947607421875,
+      "codec": "jpeg",
+      "dataset": "sroie",
+      "selection_role": "median_gt_count",
+      "total_bits": 77628
+    },
+    {
+      "budget_bits": 163840,
+      "budget_fraction": 0.889666748046875,
+      "codec": "jpeg",
+      "dataset": "sroie",
+      "selection_role": "median_gt_count",
+      "total_bits": 145763
+    },
+    {
+      "budget_bits": 81920,
+      "budget_fraction": 0.74150390625,
+      "codec": "jp2",
+      "dataset": "sroie",
+      "selection_role": "median_gt_count",
+      "total_bits": 60744
+    },
+    {
+      "budget_bits": 163840,
+      "budget_fraction": 0.6733154296875,
+      "codec": "jp2",
+      "dataset": "sroie",
+      "selection_role": "median_gt_count",
+      "total_bits": 110316
+    },
+    {
+      "budget_bits": 81920,
+      "budget_fraction": 0.93662109375,
+      "codec": "webp",
+      "dataset": "sroie",
+      "selection_role": "high_gt_count",
+      "total_bits": 76728
+    },
+    {
+      "budget_bits": 163840,
+      "budget_fraction": 0.906280517578125,
+      "codec": "webp",
+      "dataset": "sroie",
+      "selection_role": "high_gt_count",
+      "total_bits": 148485
+    },
+    {
+      "budget_bits": 81920,
+      "budget_fraction": 0.949658203125,
+      "codec": "jpeg",
+      "dataset": "sroie",
+      "selection_role": "high_gt_count",
+      "total_bits": 77796
+    },
+    {
+      "budget_bits": 163840,
+      "budget_fraction": 0.89449462890625,
+      "codec": "jpeg",
+      "dataset": "sroie",
+      "selection_role": "high_gt_count",
+      "total_bits": 146554
+    },
+    {
+      "budget_bits": 81920,
+      "budget_fraction": 0.74296875,
+      "codec": "jp2",
+      "dataset": "sroie",
+      "selection_role": "high_gt_count",
+      "total_bits": 60864
+    },
+    {
+      "budget_bits": 163840,
+      "budget_fraction": 0.6662109375,
+      "codec": "jp2",
+      "dataset": "sroie",
+      "selection_role": "high_gt_count",
+      "total_bits": 109152
+    }
+  ],
+  "loss_rate": 0.0,
+  "mode": "tiled",
+  "pages": 6,
+  "ranges": {
+    "jp2": {
+      "maximum": 0.88916015625,
+      "minimum": 0.628045654296875,
+      "n": 12
+    },
+    "jpeg": {
+      "maximum": 0.969140625,
+      "minimum": 0.889666748046875,
+      "n": 12
+    },
+    "webp": {
+      "maximum": 0.9493408203125,
+      "minimum": 0.884173583984375,
+      "n": 12
+    }
+  },
+  "selection": "Low, median and high annotation count among frozen test pages in each dataset; OCR outcomes not used",
+  "source_manifest_sha256": "1341dea3538099e7c955c0274ff0cea9f167ca40bfb51e0fc81d1a2959f5a40e"
+}
